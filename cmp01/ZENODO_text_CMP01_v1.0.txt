@@ -1,0 +1,44 @@
+TITLE
+CMP-01 v1.0: Frozen Protocol for the ALADIN Native-Cylindrical MHD Driver v4.0.2 vs Athena++ Z-Pinch Instability Comparison (Track T1)
+
+DESCRIPTION
+Frozen comparison protocol and complete pre-competition evidence for CMP-01, the first public accuracy comparison between the ALADIN Native-Cylindrical MHD Driver v4.0.2 (10.5281/zenodo.24654690) and Athena++ (commit 1395e2f543f4368d448cb1a2cf92ba1f910e3416).
+
+The benchmark is the linear growth of the kink (m = 1) and sausage (m = 0) instabilities of a far-wall Z-pinch with an exact polynomial equilibrium, measured against independent references: kink 0.37633792230674074 (relative uncertainty 1.1e-8) and sausage 0.19045576553497445 (4.6e-8), from finite-difference and Chebyshev eigenvalue oracles; geometry allowance for the Cartesian square box taken exclusively from the hashed re-execution ORACLE4S_REFINE_record (u_geom = 3.51e-8 kink, 3.22e-7 sausage; earlier unsaved figures superseded). Both codes start from the same reference eigenfunctions, are measured with the same projection and fit script, and are scored at matched physical resolution on three levels, in four configurations (ALADIN with and without well-balancing; Athena++ qualified best and baseline). Accuracy, robustness, convergence, cost and capability are reported separately; no overall winner is computed.
+
+This record contains no competition result. It contains the rules, the references, the harnesses for both codes, and every pre-competition record, including exploratory runs made before the freeze, errors and their corrections, and known ALADIN limitations. All files are listed with full SHA-256 checksums.
+
+Open Science pillars: MMS, ByteWise, ByByte, MakeReport, Bundle, REC.
+
+Author: Mihai Alexandru Bucurenciu (ALADIN Plasma Cosmology), ORCID 0009-0006-4457-557X.
+AI assistant Team: SuperGrok, Claude, ChatGPT
+
+KEYWORDS (one per line)
+ALADIN Plasma Cosmology
+Aladin Driver
+Aladin Native-Cylindrical MHD Driver
+Z-pinch
+JxB
+Athena++
+code comparison
+benchmark protocol
+magnetohydrodynamics
+MHD
+kink instability
+sausage instability
+linear growth rate
+eigenmode
+well-balanced scheme
+constrained transport
+cylindrical coordinates
+reproducibility
+open science
+
+VERSION
+v1.0
+
+RESOURCE TYPE
+Other (protocol) — or Dataset
+
+RELATED IDENTIFIERS
+10.5281/zenodo.24654690 (is supplement to / references: ALADIN Driver v4.0.2)
