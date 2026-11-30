@@ -1,0 +1,10 @@
+FW-GROW-01 post-processing plan, AMENDMENT 2 (30 November 2026, Claude), written after the twelve campaign runs and BEFORE any of the runs below.
+Finding that motivates it (published as is): the 48 -> 96 "refinement" refined only r (nphi = nz = 16 fixed).  Kink error went -4.79 % -> -5.20 %
+(wb on); sausage -9.63 % -> -6.32 %.  This is NOT a convergence test; the campaign design was Claude's error.  The twelve runs stay unchanged.
+Direction-separated error study (fwmode_series.py, eps = 1e-5, well-balanced, nr = 48, t_end = 15, fit t >= 2, deduplicated fits reported
+alongside the original-procedure fit):
+  Z1  nz = 16, 32, 64 (nphi = 16)            m = 1 and m = 0
+  P1  nphi = 16, 32, 64 (nz = 16)            m = 1
+  T1  CFL = 0.4, 0.2, 0.1 (16 x 16)          m = 1 and m = 0      (plan item 3)
+  C1  matched controls, wb off, 48 x 16 x 16, m = 1 and m = 0      (plan item 4, fwcontrol.py)
+The CFL 0.4 / 16 x 16 runs double as the ByByte reruns of the corresponding campaign runs (amendment A1 criterion).  No run is discarded.

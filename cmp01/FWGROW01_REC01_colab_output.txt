@@ -1,0 +1,34 @@
+[Founder's Colab output, pasted in chat 30 November 2026 08:47 CET, preserved verbatim]
+Saving FWGROW01_REPRO_colab.tar.gz to FWGROW01_REPRO_colab.tar.gz
+bundle hashes: 38/38 OK
+x86_64 python 3.13.16
+
+--- run m=1 well_balanced=1 eps=1e-5 grid 48x16x16 t=15 (about 1-3 min) ---
+  growth_fit         yours 0.358326187568949         Claude 0.35832618756894974       DIFF 7.22e-16
+  rel_err            yours -0.04786073272178464      Claude -0.04786073272178273      DIFF 1.92e-15
+  steps              yours 1111                      Claude 1111                      IDENTICAL
+  divB_t0            yours 1.222158548499004e-16     Claude 1.222158548499004e-16     IDENTICAL
+  divB_end           yours 1.410993279125475e-14     Claude 1.410993279125475e-14     IDENTICAL
+  amp_end_over_eps   yours 109.48902447573005        Claude 109.48902447573005        IDENTICAL
+
+--- run m=1 well_balanced=0 eps=1e-5 grid 48x16x16 t=15 (about 1-3 min) ---
+  growth_fit         yours 0.3593563848609521        Claude 0.3593563848609522        DIFF 1.11e-16
+  rel_err            yours -0.04512330707780742      Claude -0.04512330707780713      DIFF 2.91e-16
+  steps              yours 1111                      Claude 1111                      IDENTICAL
+  divB_t0            yours 1.222158548499004e-16     Claude 1.222158548499004e-16     IDENTICAL
+  divB_end           yours 1.3612517033973935e-14    Claude 1.3612517033973935e-14    IDENTICAL
+  amp_end_over_eps   yours 110.98179396915116        Claude 110.98179396915116        IDENTICAL
+
+--- run m=0 well_balanced=1 eps=1e-5 grid 48x16x16 t=15 (about 1-3 min) ---
+  growth_fit         yours 0.1721194352143598        Claude 0.17211943521435968       DIFF 1.11e-16
+  rel_err            yours -0.09627717050468451      Claude -0.0962771705046851       DIFF 5.83e-16
+  steps              yours 1110                      Claude 1110                      IDENTICAL
+  divB_t0            yours 0.0                       Claude 0.0                       IDENTICAL
+  divB_end           yours 0.0                       Claude 0.0                       IDENTICAL
+  amp_end_over_eps   yours 6.70268970626707          Claude 6.70268970626707          IDENTICAL
+
+===== SUMMARY =====
+m=1 wb=1: DIFFERENT
+m=1 wb=0: DIFFERENT
+m=0 wb=1: DIFFERENT
+results copied to /content/drive/MyDrive/ALADIN_runs/CMP01/FWGROW01_repro

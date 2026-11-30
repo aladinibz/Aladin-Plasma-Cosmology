@@ -1,0 +1,10 @@
+FW-GROW-01 post-processing plan, frozen BEFORE the campaign results are complete (30 November 2026, Claude; reviewed by ChatGPT).
+1. The twelve campaign runs (fwmode_run.py, fwgrow01.log, fwgrow01_*.json) are kept unchanged with their original growth rates.
+2. Deduplication: each run is re-executed with fwmode_series.py (same arguments, CFL 0.4).  Acceptance of the rerun as "the same run":
+   its original-procedure growth equals the campaign value bit for bit (float hex).  If not, that is reported as a ByByte failure and
+   no deduplicated value is quoted for that run.  Reported: original growth, deduplicated growth, absolute and relative difference,
+   sample counts (original / deduplicated), identical fit window (t >= 2 to t_end), fit residual rms and max for both.
+3. Temporal error: fixed grid nr = 48 (16 x 16), eps = 1e-5, well-balanced, m = 1 and m = 0, CFL 0.4 / 0.2 / 0.1 (deduplicated fits).
+4. Matched controls: eps = 0, same grids, well-balanced on and off; (m, k) projection of the control reported raw; background-subtracted
+   modal amplitude = (perturbed - control) projection, both reported.  Script to be written and hashed before it is run.
+5. No run is discarded or retuned.  All outputs bundled with SHA256SUMS.

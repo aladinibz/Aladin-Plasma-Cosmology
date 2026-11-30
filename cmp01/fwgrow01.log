@@ -1,0 +1,28 @@
+{"m": 1, "well_balanced": true, "eps": 1e-05, "steps": 1111, "divB_t0": 1.222158548499004e-16, "divB_end": 1.410993279125475e-14, "purity_t0": {"shape_contamination": 2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.35832618756894974, "rel_err": -0.04786073272178273, "amp_end_over_eps": 109.48902447573005, "wall_s": 62.9501371383667}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 1, "well_balanced": true, "eps": 1e-06, "steps": 1110, "divB_t0": 1.305847660442776e-16, "divB_end": 2.4879889229601833e-14, "purity_t0": {"shape_contamination": -2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.3583485791697579, "rel_err": -0.047801234077457316, "amp_end_over_eps": 109.53137116364375, "wall_s": 60.09518337249756}
+{"m": 1, "well_balanced": false, "eps": 1e-05, "steps": 1111, "divB_t0": 1.222158548499004e-16, "divB_end": 1.3612517033973935e-14, "purity_t0": {"shape_contamination": 2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.3593563848609522, "rel_err": -0.04512330707780713, "amp_end_over_eps": 110.98179396915116, "wall_s": 55.43428063392639}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 1, "well_balanced": false, "eps": 1e-06, "steps": 1110, "divB_t0": 1.305847660442776e-16, "divB_end": 1.3495116658247914e-14, "purity_t0": {"shape_contamination": -2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.3609542627531726, "rel_err": -0.040877448588309974, "amp_end_over_eps": 112.30284462584956, "wall_s": 54.14419889450073}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 0, "well_balanced": true, "eps": 1e-05, "steps": 1110, "divB_t0": 0.0, "divB_end": 0.0, "purity_t0": {"shape_contamination": -2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.17211943521435968, "rel_err": -0.0962771705046851, "amp_end_over_eps": 6.70268970626707, "wall_s": 55.70904803276062}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 0, "well_balanced": true, "eps": 1e-06, "steps": 1110, "divB_t0": 0.0, "divB_end": 0.0, "purity_t0": {"shape_contamination": -2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.17211854882958547, "rel_err": -0.09628182451807515, "amp_end_over_eps": 6.702593111404919, "wall_s": 56.47851300239563}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 0, "well_balanced": false, "eps": 1e-05, "steps": 1110, "divB_t0": 0.0, "divB_end": 0.0, "purity_t0": {"shape_contamination": -2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.16898374868464472, "rel_err": -0.11274126998023307, "amp_end_over_eps": 6.206878692497546, "wall_s": 50.58979034423828}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 0, "well_balanced": false, "eps": 1e-06, "steps": 1110, "divB_t0": 0.0, "divB_end": 0.0, "purity_t0": {"shape_contamination": -2.220446049250313e-16, "other_fourier": 0.0}, "growth_fit": 0.16923146582443313, "rel_err": -0.11144061712714148, "amp_end_over_eps": 6.2328253692803885, "wall_s": 48.37119174003601}
+{"m": 1, "well_balanced": true, "eps": 1e-05, "steps": 2223, "divB_t0": 1.3322159257725626e-16, "divB_end": 2.4638111212311467e-14, "purity_t0": {"shape_contamination": 3.3306690738754696e-16, "other_fourier": 0.0}, "growth_fit": 0.35677652884149613, "rel_err": -0.051978463930041276, "amp_end_over_eps": 105.80454940149716, "wall_s": 239.6657087802887}
+{"m": 1, "well_balanced": false, "eps": 1e-05, "steps": 2223, "divB_t0": 1.3322159257725626e-16, "divB_end": 1.995717625296906e-14, "purity_t0": {"shape_contamination": 3.3306690738754696e-16, "other_fourier": 0.0}, "growth_fit": 0.35652783761241424, "rel_err": -0.05263928273941446, "amp_end_over_eps": 105.32655058266633, "wall_s": 210.8079869747162}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 0, "well_balanced": true, "eps": 1e-05, "steps": 2220, "divB_t0": 0.0, "divB_end": 0.0, "purity_t0": {"shape_contamination": 0.0, "other_fourier": 0.0}, "growth_fit": 0.17841522210491667, "rel_err": -0.06322078535243476, "amp_end_over_eps": 7.343534054885368, "wall_s": 321.30077171325684}
+/home/claude/cmp01/fwmode_run.py:68: RuntimeWarning: invalid value encountered in divide
+  loc = np.diff(np.log(np.abs(As))) / np.diff(ts)
+{"m": 0, "well_balanced": false, "eps": 1e-05, "steps": 2220, "divB_t0": 0.0, "divB_end": 0.0, "purity_t0": {"shape_contamination": 0.0, "other_fourier": 0.0}, "growth_fit": 0.17610155891882653, "rel_err": -0.0753688047694662, "amp_end_over_eps": 7.022544060506031, "wall_s": 247.47975969314575}

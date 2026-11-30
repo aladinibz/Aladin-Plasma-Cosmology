@@ -1,0 +1,19 @@
+FW-GROW-01 REC-01: independent reproduction by the Founder on Google Colab (CPU, x86_64, Python 3.13.16), 30 November 2026, 08:43-08:47 CET.
+Reference: Claude's campaign runs (x86_64 Xeon 2 cores, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1).  Bundle FWGROW01_REPRO_colab.tar.gz:
+38/38 hashes OK; driver core = published v4.0.2 (29 files, MANIFEST_v4.0.2.sha256); fwmode_run.py 81e8245e... (GitHub commit f13b9e7).
+Run (48x16x16, eps 1e-5, t 15)   steps     divB_t0   divB_end   amp_end/eps (17 digits)   growth_fit difference
+m=1 wb=1                         IDENT     IDENT     IDENT      IDENT                     7.22e-16 (~13 ulp)
+m=1 wb=0                         IDENT     IDENT     IDENT      IDENT                     1.11e-16 (2 ulp)
+m=0 wb=1                         IDENT     IDENT     IDENT      IDENT                     1.11e-16 (4 ulp)
+Script verdict: "DIFFERENT" for all three (strict test on all six fields, kept as printed).  Reading: every recorded simulation output is
+bit-identical across machines and Python versions; the fitted growth rates differ by 2-13 ulp.  Leading hypothesis: platform-dependent
+rounding in the least-squares fit (np.polyfit) -- NOT confirmed; test: fit identical saved time series on both machines (series now saved).
+Full-state and trajectory identity: not verifiable for these runs (no state hashes stored); verified for future runs via fwmode_series.py.
+Environments (Founder's Colab printout, 08:48 CET; Claude's from numpy.show_config / lscpu):
+  Colab : Linux 6.6.159, Python 3.13.16, NumPy 2.4.6, SciPy 1.16.3, OpenBLAS 0.3.31.188.0 (DYNAMIC_ARCH, Haswell build), SIMD found X86_V3, X86_V4
+  Claude: Linux 6.18.44, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, OpenBLAS 0.3.34.106.0 (DYNAMIC_ARCH), CPU with AVX-512
+  Different NumPy, SciPy and OpenBLAS versions.  Consistent with the least-squares hypothesis (polyfit -> LAPACK via OpenBLAS); not a proof.
+  The simulation outputs agreed bit for bit despite these differences.
+Runtime BLAS (threadpoolctl): Colab OpenBLAS 0.3.31, kernel SkylakeX, 12 threads; Claude OpenBLAS 0.3.34, kernel SkylakeX, 1 thread.
+  Same kernel family, different OpenBLAS version and thread count.  Either can change the last bits of a LAPACK least-squares solve;
+  attribution still unconfirmed (isolated same-series fit test pending).

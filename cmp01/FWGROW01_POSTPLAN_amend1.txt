@@ -1,0 +1,11 @@
+FW-GROW-01 post-processing plan, AMENDMENT 1 (ChatGPT safeguards, 30 November 2026).  FWGROW01_POSTPLAN.txt (sha256 d0173552...) is kept unchanged.
+A1. ByByte for the twelve originals: the campaign JSON stores growth_fit, steps, divB_t0, divB_end, amp_end_over_eps, rel_err.  A rerun is
+    "the same run" only if ALL of these are identical (exact float equality).  The originals did NOT store final-state checksums or
+    time-step histories; for them that check is impossible and is stated as such.  The reruns now record final-state SHA-256 (all U, B
+    arrays), a SHA-256 of the time history and the step count, so every future rerun is checked at state level.
+A2. Matched controls: subtract the complex (m, k) modal coefficients (perturbed - control) per radius BEFORE any norm or projection
+    magnitude is taken; the raw coefficients of both runs are stored.
+A3. CFL study: same grid (48 x 16 x 16), same physical end time 15, same initial state, same fit window and fitting code; only CFL changes.
+A4. Environment: execution environment recorded in FWGROW01_ENV.txt (frozen with this amendment).
+A5. Provenance: a checksum fixes content, not creation time.  Time evidence: this file's hash is sent to the Founder (chat record,
+    timestamped by the platform) before the results; the Founder may additionally post it publicly (GitHub commit or Zenodo draft).
