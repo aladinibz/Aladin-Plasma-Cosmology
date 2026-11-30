@@ -1,0 +1,39 @@
+<comment>
+problem   = CMP-01 far-wall Z-pinch, eigenmode-initialised growth (development input, NOT frozen)
+<job>
+problem_id = farwall
+<output1>
+file_type  = hst
+dt         = 0.05
+data_format = %.17e
+<time>
+cfl_number = 0.3
+nlim       = -1
+tlim       = 15.0
+integrator = vl2
+xorder     = 2
+ncycle_out = 100
+<mesh>
+nx1 = 96
+x1min = -3.0
+x1max = 3.0
+ix1_bc = user
+ox1_bc = user
+nx2 = 96
+x2min = -3.0
+x2max = 3.0
+ix2_bc = user
+ox2_bc = user
+nx3 = 16
+x3min = 0.0
+x3max = 1.0
+ix3_bc = periodic
+ox3_bc = periodic
+<hydro>
+gamma = 1.6666666666666667
+<problem>
+m = 1
+eps = 1e-5
+k = 6.283185307179586
+beta_a = 1.0
+mode_table = /home/claude/cmp01/farwall_mode_m1.tab

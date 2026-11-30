@@ -1,0 +1,5 @@
+FW-GROW-01 post-processing plan, AMENDMENT 3 (30 November 2026, Claude), written BEFORE the run below.
+Reason: the "1.5e-4 vs 5e-8" step-sequence sensitivity compared different perturbations (wb off: time steps clipped at the control sample
+times; wb on: CFL halved).  Not a like-for-like ratio; it is not to be published as one.
+C2  fwcontrol.py 1 1 1e-5 48 16 16 15  and  fwcontrol.py 0 1 1e-5 48 16 16 15  (well-balanced, same segmented sampling as C1).
+    Reported: |growth(segmented) - growth(campaign)| / growth(campaign) for wb on, next to the wb-off values from C1 (same procedure).
