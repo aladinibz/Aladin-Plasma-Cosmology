@@ -1,0 +1,17 @@
+{
+ "kink": {
+  "g_ref": 0.37633792230674074,
+  "g_ref_hex": "0x1.815eba72354a1p-2",
+  "u_ref": 1.0618263312264409e-08,
+  "square_extrapolated": 0.3763379355200888,
+  "u_geom": 3.5110328508384735e-08
+ },
+ "sausage": {
+  "g_ref": 0.19045576553497445,
+  "g_ref_hex": "0x1.860dac227578cp-3",
+  "u_ref": 4.5948705488032206e-08,
+  "square_extrapolated": 0.19045570428282887,
+  "u_geom": 3.2160825063912875e-07
+ },
+ "rule": "g_ref = Richardson(600, 1200) of the FD oracle (ORACLE-3F kink, ORACLE-1F sausage); u_ref = 2 |R(300,600) - R(600,1200)| / g_ref; u_geom = |square extrapolation (ORACLE4S_REFINE_record.json) - g_ref| / g_ref.  Kink cross-check: Chebyshev N = 181 differs by 3.9e-9."
+}
