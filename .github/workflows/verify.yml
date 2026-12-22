@@ -1,0 +1,31 @@
+name: Verify fingerprints
+
+# Re-checks every folder's fingerprint list on every push and pull request.
+# Read-only: it changes nothing in the repository.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every FOLDER_SHA*SUMS.txt
+        run: |
+          set -euo pipefail
+          status=0
+          for list in $(find . -name 'FOLDER_SHA*SUMS.txt' -not -path './.git/*' | sort); do
+            dir=$(dirname "$list"); name=$(basename "$list")
+            bits=$(echo "$name" | sed -E 's/FOLDER_SHA([0-9]+)SUMS.txt/\1/')
+            if (cd "$dir" && "sha${bits}sum" --quiet --strict -c "$name"); then
+              echo "OK      $dir  ($(wc -l < "$list") files, SHA-$bits)"
+            else
+              echo "FAILED  $dir"; status=1
+            fi
+          done
+          exit $status

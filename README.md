@@ -5,6 +5,7 @@
 **Native cylindrical MHD for Z-pinch and J × B plasma dynamics, from the laboratory to astrophysical scales**
 
 [![DOI: Driver v4.0.2](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24654690-1F5FAD.svg)](https://doi.org/10.5281/zenodo.24654690)
+[![Fingerprints verified](https://github.com/aladinibz/Aladin-Plasma-Cosmology/actions/workflows/verify.yml/badge.svg)](https://github.com/aladinibz/Aladin-Plasma-Cosmology/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![CUDA / CuPy](https://img.shields.io/badge/CUDA-CuPy%20RawKernel-76B900.svg)
@@ -27,6 +28,53 @@
 [Overview](#overview) · [Z-pinch](#the-z-pinch) · [Z-pinch benchmark](#native-cylindrical-z-pinch--benchmark-status) · [Far-Wall benchmark](#aladin-z-pinch-far-wall-benchmark--from-equilibrium-to-instability) · [J × B](#the-j--b-force) · [History](#historical-foundations) · [Driver](#aladin-native-cylindrical-mhd-driver) · [Comparisons](#comparative-verification--head-to-head-against-established-mhd-codes) · [Gen II](#gen-ii--accuracy-and-admissibility-in-development) · [Results](#quantitative-results) · [Kernels](#the-eleven-kernels--purpose-and-archival-references) · [Verification](#verification) · [OpenScience](#aladin-openscience--establishing-trustworthy-computational-evidence) · [Roadmap](#roadmap) · [Programs](#research-programs) · [Lab](#the-aladin-lab) · [Release Register](RELEASES.md) · [Reproducing](REPRODUCING.md) · [Cite](#citation)
 
 </div>
+
+---
+
+## ALADIN at a glance
+
+**ALADIN** is a research platform for magnetized plasma dynamics in **native cylindrical geometry**: a GPU-accelerated MHD Driver built from eleven kernels, each verified in its own campaign, its benchmarks, its head-to-head comparisons with established codes, and the Open Science infrastructure that makes every result checkable.
+
+**[Download the frozen Gen I release](https://doi.org/10.5281/zenodo.24654690) · [Explore the kernels](Kernels/README.md) · [Reproduce a result](REPRODUCING.md) · [Release Register](RELEASES.md)**
+
+| Scientific computing | Research verification | Open Science infrastructure |
+|---|---|---|
+| Native cylindrical finite volumes through the axis, staggered magnetic fields with upwind constrained transport, GPU = CPU bit-reproducible kernels | Exact and manufactured solutions, independent eigenmode references, convergence studies, pre-registered comparisons with Athena++, PLUTO and MPI-AMRVAC | Frozen acceptance criteria, bitwise comparisons, evidence bundles, checkpoint recovery, ORACLE and ProofTrail; every FAIL kept |
+
+### Software generations
+
+| Generation | Status | Use it for |
+|---|---|---|
+| **Gen I — Driver v4.0.2** | Released and frozen · [10.5281/zenodo.24654690](https://doi.org/10.5281/zenodo.24654690) | Published benchmarks, controlled experiments, comparison evidence |
+| **Gen II — Driver v5.0** | In development · [plan and status](GenII_Driver_v5.0/README.md) | Higher-order reconstruction with admissibility, field and diagnostics registries, sealed runs |
+| **Gen III — Driver v6.0** | Planned · [scope](GenIII_Driver_v6.0/README.md) | Plasma–vacuum interfaces and relativistic physics |
+
+Development results are not release-level claims until they are released.
+
+### Headline results
+
+| Result | Measured | Scope and evidence |
+|---|---|---|
+| **Equilibrium preservation** (well-balanced residual) | Z-pinch drift ≈ 2e-17 to t = 15: **12.5–13.9 orders of magnitude** below PLUTO's best scheme | CMP-02, [10.5281/zenodo.24837689](https://doi.org/10.5281/zenodo.24837689) |
+| **Current density through the axis** | **84 of 84** decisive headline rows against MPI-AMRVAC; axis-ring current error 1.46e-3 vs 9.18 for $m=2$ at h = 1/128 | CMP-03, [10.5281/zenodo.24906543](https://doi.org/10.5281/zenodo.24906543) |
+| **Kink and sausage growth rates** | More accurate in **all 12** head-to-head rows against MPI-AMRVAC (finest kink +0.115 % vs −1.298 %) | CMP-03, same record |
+| **Bessel J₀ Lundquist field through the axis** | Current order **2.000** (axis 2.00); equilibrium held with GPU = CPU | LUND-01, [10.5281/zenodo.24566722](https://doi.org/10.5281/zenodo.24566722) |
+| **Where the comparison codes lead** | PLUTO and Athena++ on growth-rate accuracy at coarse grids and on parts of the axis current; MPI-AMRVAC on the Lundquist-field J × B | Stated in each report; the reason Gen II begins with reconstruction |
+
+Results apply to the tested configurations and frozen criteria. Untested regimes are open.
+
+### Research entry points
+
+| If you are interested in… | Start here |
+|---|---|
+| Z-pinch equilibrium and current-driven instabilities | [Aladin Z-Pinch Far-Wall Benchmark](https://doi.org/10.5281/zenodo.24906944) |
+| Force-free fields and the native cylindrical axis | [LUND-01](https://doi.org/10.5281/zenodo.24566722) |
+| Numerical methods and kernel design | [Kernel registry](Kernels/README.md) |
+| Benchmarking against established codes | [Athena++](https://doi.org/10.5281/zenodo.24741238) · [PLUTO](https://doi.org/10.5281/zenodo.24837689) · [MPI-AMRVAC](https://doi.org/10.5281/zenodo.24906543) |
+| Verification methodology and traceability | [ORACLE](https://doi.org/10.5281/zenodo.24978825) · [ProofTrail](https://doi.org/10.5281/zenodo.25293947) |
+| Reproducing a result yourself | [Reproduction guide](REPRODUCING.md) · [Release Register](RELEASES.md) |
+
+*Known failures, limitations and correction histories are part of the scientific record. Astrophysical hypotheses remain hypotheses until tested.*
 
 ---
 
