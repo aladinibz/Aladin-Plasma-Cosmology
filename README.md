@@ -4,6 +4,7 @@
 
 **Native cylindrical MHD for Z-pinch and J × B plasma dynamics, from the laboratory to astrophysical scales**
 
+[![DOI: Driver v4.0.2](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24654690-1F5FAD.svg)](https://doi.org/10.5281/zenodo.24654690)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![CUDA / CuPy](https://img.shields.io/badge/CUDA-CuPy%20RawKernel-76B900.svg)
@@ -23,7 +24,7 @@
 
 **[www.aladinplasmacosmology.com](https://www.aladinplasmacosmology.com)** — the project's home: physics, technology, open science, cosmology, news, the ALADIN Plasma Cosmology Journal and official downloads
 
-[Overview](#overview) · [Z-pinch](#the-z-pinch) · [Z-pinch benchmark](#native-cylindrical-z-pinch--benchmark-status) · [Far-Wall benchmark](#aladin-z-pinch-far-wall-benchmark--from-equilibrium-to-instability) · [J × B](#the-j--b-force) · [History](#historical-foundations) · [Driver](#aladin-native-cylindrical-mhd-driver) · [Comparisons](#comparative-verification--head-to-head-against-established-mhd-codes) · [Gen II](#gen-ii--accuracy-and-admissibility-in-development) · [Results](#quantitative-results) · [Kernels](#the-eleven-kernels--purpose-and-archival-references) · [Verification](#verification) · [OpenScience](#aladin-openscience--establishing-trustworthy-computational-evidence) · [Roadmap](#roadmap) · [Programs](#research-programs) · [Lab](#the-aladin-lab)
+[Overview](#overview) · [Z-pinch](#the-z-pinch) · [Z-pinch benchmark](#native-cylindrical-z-pinch--benchmark-status) · [Far-Wall benchmark](#aladin-z-pinch-far-wall-benchmark--from-equilibrium-to-instability) · [J × B](#the-j--b-force) · [History](#historical-foundations) · [Driver](#aladin-native-cylindrical-mhd-driver) · [Comparisons](#comparative-verification--head-to-head-against-established-mhd-codes) · [Gen II](#gen-ii--accuracy-and-admissibility-in-development) · [Results](#quantitative-results) · [Kernels](#the-eleven-kernels--purpose-and-archival-references) · [Verification](#verification) · [OpenScience](#aladin-openscience--establishing-trustworthy-computational-evidence) · [Roadmap](#roadmap) · [Programs](#research-programs) · [Lab](#the-aladin-lab) · [Release Register](RELEASES.md) · [Reproducing](REPRODUCING.md) · [Cite](#citation)
 
 </div>
 
@@ -796,16 +797,35 @@ AI assistant team: Claude, ChatGPT, SuperGrok, Perplexity
 
 ## Citation
 
+Please cite the archived release you used. For the Driver:
+
 ```bibtex
-@software{aladin_plasma_cosmology_2026,
-  author  = {Bucurenciu, Mihai Alexandru},
-  title   = {ALADIN Plasma Cosmology},
-  year    = {2026},
-  url     = {https://github.com/aladinibz/Aladin-Plasma-Cosmology},
-  note    = {ALADIN Native-Cylindrical MHD Driver; project website https://www.aladinplasmacosmology.com},
-  license = {MIT}
+@software{bucurenciu_aladin_driver_v402_2026,
+  author    = {Bucurenciu, Mihai Alexandru},
+  title     = {{ALADIN Native-Cylindrical MHD Driver v4.0.2}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {4.0.2},
+  doi       = {10.5281/zenodo.24654690},
+  url       = {https://doi.org/10.5281/zenodo.24654690}
 }
 ```
+
+For the benchmark:
+
+```bibtex
+@misc{bucurenciu_farwall_benchmark_2026,
+  author    = {Bucurenciu, Mihai Alexandru},
+  title     = {{Aladin Z-Pinch Far-Wall Benchmark}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.1},
+  doi       = {10.5281/zenodo.24906944},
+  url       = {https://doi.org/10.5281/zenodo.24906944}
+}
+```
+
+Kernels, comparison campaigns and methodology records each have their own DOI: see the [Release Register](RELEASES.md). Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff).
 
 **Mihai Alexandru Bucurenciu (Aladin)** · [ORCID 0009-0006-4457-557X](https://orcid.org/0009-0006-4457-557X) · [aladinplasmacosmology.com](https://www.aladinplasmacosmology.com) · aladinibz@proton.me
 Archival releases, kernel verification reports and the CMP comparison campaigns on Zenodo.

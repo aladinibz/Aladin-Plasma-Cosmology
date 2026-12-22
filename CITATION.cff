@@ -1,26 +1,68 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "ALADIN Plasma Cosmology"
+message: "If you use this software or its benchmarks, please cite the archived release below."
+title: "ALADIN Plasma Cosmology — ALADIN Native-Cylindrical MHD Driver"
+type: software
 authors:
   - family-names: Bucurenciu
     given-names: Mihai Alexandru
     orcid: "https://orcid.org/0009-0006-4457-557X"
     alias: Aladin
+    website: "https://www.aladinplasmacosmology.com"
 repository-code: "https://github.com/aladinibz/Aladin-Plasma-Cosmology"
-url: "https://github.com/aladinibz/Aladin-Plasma-Cosmology"
+url: "https://www.aladinplasmacosmology.com"
 license: MIT
-version: 2.1
-date-released: 2026-11-09
+version: 4.0.2
+doi: 10.5281/zenodo.24654690
+date-released: 2026-11-29
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24654690
+    description: "ALADIN Driver v4.0.2 (Gen I release)"
+  - type: doi
+    value: 10.5281/zenodo.24906944
+    description: "Aladin Z-Pinch Far-Wall Benchmark v1.1"
+  - type: doi
+    value: 10.5281/zenodo.24566722
+    description: "LUND-01: Bessel J0 Lundquist force-free benchmark"
+  - type: doi
+    value: 10.5281/zenodo.24741238
+    description: "CMP-01 results: ALADIN v4.0.2 vs Athena++"
+  - type: doi
+    value: 10.5281/zenodo.24837689
+    description: "CMP-02 results: ALADIN v4.0.2 vs PLUTO 4.4"
+  - type: doi
+    value: 10.5281/zenodo.24906543
+    description: "CMP-03 final results: ALADIN v4.0.2 vs MPI-AMRVAC v3.2"
 keywords:
-  - plasma
+  - ALADIN Plasma Cosmology
+  - Aladin Driver
+  - Aladin Native-Cylindrical MHD Driver
+  - magnetohydrodynamics
   - MHD
-  - cosmology
+  - native cylindrical coordinates
   - Z-pinch
-  - cylindrical
+  - Zpinch
+  - J×B
+  - JxB
+  - Lorentz force
+  - constrained transport
+  - HLLD
   - GPU
+  - CUDA
   - CuPy
-  - ALADIN
+  - bit-reproducibility
+  - open science
+  - plasma
 abstract: >-
-  High-performance explicit cylindrical MHD / QMHD driver for plasma cosmology.
-  Features staggered constrained transport, production UCT+Hall EMF kernels,
-  cylindrical HLLD solvers, G₂ entropy geometry, and gyrotropic kinetic closures.
+  The ALADIN Native-Cylindrical MHD Driver is a GPU-accelerated
+  magnetohydrodynamics solver in native cylindrical coordinates (r, phi, z),
+  built from eleven computational kernels: conserved-to-primitive recovery,
+  a gyrotropic kinetic closure, a G2 diagnostic, directional HLLD Riemann
+  solvers, a well-balanced residual, upwind constrained-transport EMF and
+  assembly, cylindrical current reconstruction and divergence cleaning.
+  It is developed to study the Z-pinch and the J x B force through
+  controlled numerical experiments, with every kernel verified in its own
+  campaign, GPU = CPU bit-reproducible evaluation where certified, and
+  pre-registered comparisons against Athena++, PLUTO and MPI-AMRVAC.
+  Every release is archived on Zenodo with its evidence bundle, and
+  failures are kept in the record.
