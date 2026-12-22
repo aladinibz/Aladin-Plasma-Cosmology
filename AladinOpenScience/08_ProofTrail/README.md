@@ -30,4 +30,4 @@ The inventoried ALADIN research history since 16 November 2026 was put under its
 ProofTrail proves where a conclusion came from and that its evidence is unchanged. It does not by itself prove that the conclusion is physically correct: that rests on the verification and validation described in each campaign.
 
 ---
-[OpenScience](../README.md) · [Back to the main README](../../README.md) · [Known limitations](../../LIMITATIONS.md)
+[ALADIN OpenScience](../README.md) · [Back to the main README](../../README.md) · [Known limitations](../../LIMITATIONS.md)

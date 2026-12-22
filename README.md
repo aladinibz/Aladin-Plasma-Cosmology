@@ -73,7 +73,7 @@ Results apply to the tested configurations and frozen criteria. Untested regimes
 | Force-free fields and the native cylindrical axis | [LUND-01](https://doi.org/10.5281/zenodo.24566722) |
 | Numerical methods and kernel design | [Kernel registry](Kernels/README.md) |
 | Benchmarking against established codes | [Athena++](https://doi.org/10.5281/zenodo.24741238) · [PLUTO](https://doi.org/10.5281/zenodo.24837689) · [MPI-AMRVAC](https://doi.org/10.5281/zenodo.24906543) |
-| Verification methodology and traceability | [ALADIN OpenScience](OpenScience/README.md) · [ORACLE](https://doi.org/10.5281/zenodo.24978825) · [ProofTrail](OpenScience/ProofTrail/README.md) |
+| Verification methodology and traceability | [ALADIN OpenScience](AladinOpenScience/README.md) · [ORACLE](https://doi.org/10.5281/zenodo.24978825) · [ProofTrail](AladinOpenScience/08_ProofTrail/README.md) |
 | The numerical method (cylindrical finite volumes, UCT, HLLD, the axis) | [Numerical architecture](#numerical-architecture) · [Kernel registry](Kernels/README.md) |
 | What failed, and what is not yet established | [Known limitations](LIMITATIONS.md) |
 | Reproducing a result yourself | [Reproduction guide](REPRODUCING.md) · [Release Register](RELEASES.md) |
@@ -770,8 +770,8 @@ Driver generations: [`GenII_Driver_v5.0/`](GenII_Driver_v5.0/) (in development) 
 Aladin-Plasma-Cosmology/
 ├── AladinDriver/                       # Driver framework; v4.0.2/ = Gen I release (code, report, CPU/GPU evidence)
 ├── AladinOracle/                       # ORACLE v1.1 and campaign 01 (frozen specification, audits, checksums)
-├── OpenScience/                        # ALADIN OpenScience: the eight pillars and their evidence
-│   └── ProofTrail/                     # Aladin ProofTrail, Pillar VIII: qualification, v5.0 sealed runs, the lab archive
+├── AladinOpenScience/                  # ALADIN OpenScience: the eight pillars and their evidence
+│   └── 01_MMS/ … 08_ProofTrail/        # one folder per pillar: what it is, its evidence and its DOIs
 ├── Kernels/                            # The kernels and their test campaigns
 │   ├── PRIM/ Entropy/ GeometryAlgebra/ # slots 01-03 (Entropy = GYRO closure)
 │   ├── HLLD/ Residual/ EMF/ Curl/ GLM/ # slots 04-10
