@@ -8,11 +8,11 @@ An early exploratory script on gravity coupling, written before the ALADIN Drive
 
 ## Files and fingerprints
 
-Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Single files can be compared with the table.
+Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Fingerprints in the table are shown in groups of four characters for readability.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `gravity.py` | 9 | `745dcbec514c9094082e34261eb028daf5cf0b22006ec22a6be0d8b81f6344e6` |
+| `gravity.py` | 9 | `745d cbec 514c 9094 082e 3426 1eb0 28da f5cf 0b22 006e c22a 6be0 d8b8 1f63 44e6` |
 
 ---
 [Back to the main README](../README.md) · [Release Register](../RELEASES.md) · [Reproducing](../REPRODUCING.md)

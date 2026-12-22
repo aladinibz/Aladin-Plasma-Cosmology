@@ -10,15 +10,15 @@ ORACLE v1.1 (Pillar VII of ALADIN OpenScience): the Freeze A methodology, the fr
 
 ## Files and fingerprints
 
-Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Single files can be compared with the table.
+Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Fingerprints in the table are shown in groups of four characters for readability.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `FREEZE_B_ORACLE_campaign01_MANIFEST.md` | 4,547 | `02c523e817feb499bf115138ba74ae3ce4111ac5238f9f0fa0aeeb87de054d6f` |
-| `ORACLE_FREEZE_B_campaign01_FROZEN.tar.gz` | 1,660,588 | `3c8938f93dbde947d2468a3148044d07a1f3e39ecf2be1a9d36b77be6fd3e95f` |
-| `ORACLE_campaign01_governing_audit_R1.tar.gz` | 11,989 | `fd8061974f8fb4f2981e48b31a941cf7fea014a9bdaaf5f029fcb806d2f5690f` |
-| `ORACLE_v1.1_FREEZE_A.tar.gz` | 67,377 | `189f09c376fb9ceb75c0c9c6a44b611b902093107b2abbe965d23a1f0d19dd38` |
-| `SHA256SUMS_zenodo_ORACLE.txt` | 416 | `d543b001112b06871dcea868051ae84cec45f7674cd024eea6f86c305f726f98` |
+| `FREEZE_B_ORACLE_campaign01_MANIFEST.md` | 4,547 | `02c5 23e8 17fe b499 bf11 5138 ba74 ae3c e411 1ac5 238f 9f0f a0ae eb87 de05 4d6f` |
+| `ORACLE_FREEZE_B_campaign01_FROZEN.tar.gz` | 1,660,588 | `3c89 38f9 3dbd e947 d246 8a31 4804 4d07 a1f3 e39e cf2b e1a9 d36b 77be 6fd3 e95f` |
+| `ORACLE_campaign01_governing_audit_R1.tar.gz` | 11,989 | `fd80 6197 4f8f b4f2 981e 48b3 1a94 1cf7 fea0 14a9 bdaa f5f0 29fc b806 d2f5 690f` |
+| `ORACLE_v1.1_FREEZE_A.tar.gz` | 67,377 | `189f 09c3 76fb 9ceb 75c0 c9c6 a44b 611b 9020 9310 7b2a bbe9 65d2 3a1f 0d19 dd38` |
+| `SHA256SUMS_zenodo_ORACLE.txt` | 416 | `d543 b001 112b 0687 1dce a868 051a e84c ec45 f767 4cd0 24ee a6f8 6c30 5f72 6f98` |
 
 ---
 [Back to the main README](../README.md) · [Release Register](../RELEASES.md) · [Reproducing](../REPRODUCING.md)

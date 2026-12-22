@@ -9,15 +9,15 @@ A standalone Z-pinch benchmark from equilibrium to instability: the benchmark pa
 
 ## Files and fingerprints
 
-Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Single files can be compared with the table.
+Verify every file at once from inside this folder with `sha224sum -c FOLDER_SHA224SUMS.txt` (Linux) or `shasum -a 224 -c FOLDER_SHA224SUMS.txt` (macOS); each line must report `OK`. Fingerprints in the table are shown in groups of four characters for readability.
 
-| File | Bytes | SHA-256 |
+| File | Bytes | SHA-224 |
 |---|---:|---|
-| `Aladin_ZPinch_FarWall_Benchmark.pdf` | 289,237 | `bc257b68241a059aa7401014780a5325f0652ecefda66649ae6ad5941a79184d` |
-| `CMP01_REFERENCES_v1.json` | 685 | `08d5010e4b1b2f6cf90e8ec8f496f7185e8f95df1f3dca89390d384489bf0ce5` |
-| `cmp01_fit.py` | 2,952 | `c2593e3ca72dca112b91b9efe604e67e16af41c7956767bc98a52c05f28de75c` |
-| `farwall_mode_m0.tab` | 883,423 | `95f080ba8ef468633f73ff0cf1d374131d6fff31811b1865cd518dfb8aca7c17` |
-| `farwall_mode_m1.tab` | 441,106 | `bd9ab8a1d92d83450e2b4ee032f14422de6cb5188f7070a5708e6017e8b57943` |
+| `Aladin_ZPinch_FarWall_Benchmark.pdf` | 289,237 | `9d21 0bdd df95 bfd7 0079 e7b9 0c34 98d4 890a 81d5 8f62 64a4 fb5f 47c7` |
+| `CMP01_REFERENCES_v1.json` | 685 | `3f56 018e 91e0 cea4 a44f 7eab d8c2 b058 07b4 4212 e937 a660 446a a129` |
+| `cmp01_fit.py` | 2,952 | `76d4 e65c 8e10 250b fa89 f6a4 4e5c c115 85a5 b017 34e2 ab42 4657 0470` |
+| `farwall_mode_m0.tab` | 883,423 | `b070 8eee 798e 30cb 4692 4169 a4a4 f115 1c35 98ef ccb4 bcbe ed7b 0a07` |
+| `farwall_mode_m1.tab` | 441,106 | `aef2 efb0 217f 84a9 7fce 36ca 785a fb80 ea61 e98d 24eb 8dbf 7075 132a` |
 
 ---
 [Back to the main README](../README.md) · [Release Register](../RELEASES.md) · [Reproducing](../REPRODUCING.md)

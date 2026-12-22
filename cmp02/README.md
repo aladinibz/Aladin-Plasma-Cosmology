@@ -8,11 +8,11 @@ The second pre-registered comparison, native cylindrical against native cylindri
 
 ## Files and fingerprints
 
-Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Single files can be compared with the table.
+Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Fingerprints in the table are shown in groups of four characters for readability.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `cac.py` | 7 | `d5567d1fe3132e5eaa4a59cd797512e5040e0b69d0eff7391bae72bd967c74da` |
+| `cac.py` | 7 | `d556 7d1f e313 2e5e aa4a 59cd 7975 12e5 040e 0b69 d0ef f739 1bae 72bd 967c 74da` |
 
 ---
 [Back to the main README](../README.md) · [Release Register](../RELEASES.md) · [Reproducing](../REPRODUCING.md)

@@ -22,76 +22,76 @@ The computational kernels of the Driver, each with its code, tests, verification
 
 ## Files and fingerprints
 
-Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Single files can be compared with the table.
+Verify every file at once from inside this folder with `sha224sum -c FOLDER_SHA224SUMS.txt` (Linux) or `shasum -a 224 -c FOLDER_SHA224SUMS.txt` (macOS); each line must report `OK`. Fingerprints in the table are shown in groups of four characters for readability.
 
-| File | Bytes | SHA-256 |
+| File | Bytes | SHA-224 |
 |---|---:|---|
-| `Aladin_Limiter/ALADIN-LIM-Classical-08V-OpenScience-Bundle.tar.gz` | 100,933 | `2a36a6070ca688001da34c0983293bf788aa802375ed391b14e9f6fc0b1e17a0` |
-| `Aladin_Limiter/ALADIN-LIM-evidence-2026-11-27.tar.gz` | 74,182 | `020cfcd2f169fe9f2efc3f775162106a03ea39a0db2b70af1f796f2997be01bd` |
-| `Aladin_Limiter/ALADIN-LIM_Volume-II_G24_Technical_Report.pdf` | 113,748 | `a29f33ba4c9109985e57f23a993124383bd3f619bcede9ad2957231d5884b9c6` |
-| `Aladin_Limiter/ALADIN-LIM_Volume_III_G59_Technical_Report.pdf` | 446,213 | `609d11cbe7e5fdeafd0f1a8c1ab3feed1f6e7d6bb17b12b9917d12bf765d3713` |
-| `Aladin_Limiter/ALADIN-LIM_v0.3.27_Technical_Report.pdf` | 81,314 | `9e2871afe13fa4adb295ae106d54d3a2161e8743025e6a5d8411945e4593b721` |
-| `Aladin_Limiter/VOLUME_III_CLASSICAL_SCALAR_LIMITER_COMPLETE.tar.gz` | 122,137 | `7d901b86449d4eb66653576d1dea2b3d39e406f572dbfd4fb8452ca6895fe4c1` |
-| `Aladin_Limiter/cc.py` | 6 | `477144cc9aa7eb3be9e6f44f2a7c3aff09ed66b3beddeffc760e47b4e317b55e` |
-| `Curl/ALADIN_UCT_CURL_v1.3.tar` | 5,212,160 | `9c073a43097aa6d013284a9ecd2f678583c0bc8d17d5a7100c4e2b1f263a286d` |
-| `Curl/ALADIN_UCT_CURL_v1.3_Verification_Report.pdf` | 253,970 | `eff6082e9a7d67805bd831da942e643d612a756e458f24be7d90f8fb54b2c2d5` |
-| `Curl/ALADIN_UCT_CURL_v16_code.tar` | 1,208,320 | `787850b8ff432fb09a051fb3f84dba8f71a00c2e217638def39c175f813cdb17` |
-| `Curl/ALADIN_UCT_CURL_v16_code.tar.gz` | 376,202 | `f1300d810091364b60de6b5358da81f4af797f2f8a396054c97f3ce27cc67161` |
-| `Curl/ALADIN_UCT_CURL_v16_evidence.tar` | 204,800 | `fe7c2d2e1cb90207577e0accd4a806f924a2a2d7ad064d0857148a766a94081f` |
-| `Curl/ALADIN_UCT_CURL_v16_evidence.tar.gz` | 132,565 | `c2b989518e6d1170edea6b831deeb61ea367a5591df4d8f63a9843977033c922` |
-| `Curl/ALADIN_uct_curl_v14.tar` | 8,314,880 | `b9224f9dda56fd50b567ae81b49f44dfca3269b2ac8995efb74807ca7da53d3a` |
-| `Curl/ALADIN_uct_curl_v14_Verification_Report.pdf` | 248,679 | `22b7360db72904fde085198ca80b10b86f25e62947ba8c09fb3d94c4ba2239ac` |
-| `Curl/ALADIN_uct_curl_v15_Verification_Report.pdf` | 216,356 | `b2150b4ff5b6b8699349e48d9e1cd39e60a4a174539420023db2af9fa11157f2` |
-| `Curl/SHA256SUMS.txt` | 379 | `2158b1bed4a63422e2844e8d55482a7da251fe65207ceefd479a42d02921754c` |
-| `Curl/ZENODO_text-2.txt` | 3,388 | `ba389c33342009c8426a8cc0c13291dcd571ca428abf747166a08668e6418254` |
-| `Curl/test_uct_curl.py` | 21,099 | `1a51ee555aee9cd2e296d22cc690d6db19fbffc7060b5bf00ce1cfa176247620` |
-| `Curl/uct_curl_karnel.py` | 8,483 | `514e4903bfb15f59790916effe24d435e6d0919e48cf239258dcd309c81df8e8` |
-| `EMF/ALADIN_uct_emf_v02.tar.gz` | 573,382 | `e7231936a60bd6bf8811df479cefc8cec82afca311cc4f6d7ce8e0edeaa533d1` |
-| `EMF/ALADIN_uct_emf_v021.tar` | 1,832,960 | `4b85074cbf56a4dcfa24bc8be5ee4097e7aa38cb601f0b40e06b84f9b14a3a63` |
-| `EMF/ALADIN_uct_emf_v021_Verification_Report.pdf` | 245,640 | `14b7842c702ceafb752f97c9f369cf1709ca0902c0ad6af22d23f8be400d7dc1` |
-| `EMF/ALADIN_uct_emf_v02_Verification_Report.pdf` | 312,058 | `4c53ca6920afa12bc00c23d98015dc6032680f4f0c366ffac543e3003ebff2cd` |
-| `EMF/aladin_uct_emf_production.py` | 5,226 | `1b6c25dd9017b6f613ad1d4dd8ab52b3730594905b025b988fa45a01f9809638` |
-| `EMF/test_uct_emf.py` | 10,633 | `c991b27300ea21269d80e678147cc581be883a7932588f5f3292c79b620954c3` |
-| `EMF/uct_emf_karnel.py` | 10,583 | `b793efc325f2fd54ac7f6577f97adef2f1c1d9dad293ae7df09ad0679eb41502` |
-| `Entropy/Manifold/ALADIN_gyro_v03.tar.gz` | 685,596 | `9357abf71962bd3e77e4920e5e5d2e1ab89444be5af747253fb639060ef585a0` |
-| `Entropy/Manifold/ALADIN_gyro_v03_Verification_Report.pdf` | 197,899 | `319eaabdc444f9c5f6fbe46ee83bf51ae230db8e629582047fd5c6a1c1fcd7d6` |
-| `Entropy/Manifold/Gyrotropic/12moment_gyro.py` | 20,769 | `f85c1056e60d23311997cf72264c5958133d7236266b25c04369f046c59aeefd` |
-| `Entropy/Manifold/Gyrotropic/diag.py` | 882 | `e5dc534f62d3ffe21f55eb9ec4ab9ce66c16be9697dbb1d5cccd9824c03916ea` |
-| `Entropy/Manifold/Gyrotropic/ent_acceptance.py` | 9,871 | `5d167fe9fe8507ba318592be833a3cb8694c28c2d21b1e4bd82b61e82b6bd77a` |
-| `Entropy/Manifold/Gyrotropic/gyrotropic_cylindrical_kernel.py` | 20,769 | `f85c1056e60d23311997cf72264c5958133d7236266b25c04369f046c59aeefd` |
-| `Entropy/Manifold/Gyrotropic/validate_gyrotropic_v3.py` | 7,524 | `f8d4bac31d0e350df600218696320c03aa4093d8a63b60b14daca2b7bed80f01` |
-| `Entropy/entropy.py` | 266 | `b04e4b73b14b8c86c2fcd6077236ad222b3cca4c9d4b37eb1d18ff652f411876` |
-| `GLM/ALADIN_eglm_v02.tar.gz` | 509,469 | `d93ec6612e9672712978b9e332409dd7a7af9ddbd6d1712ad763414b82c6eadd` |
-| `GLM/ALADIN_eglm_v02_Verification_Report.pdf` | 260,977 | `9be09fb8203071c7d3a893c7df7294f845b2dca02182f77246a22bc28d0fa0a4` |
-| `GLM/eglm_production.py` | 9,889 | `c0cc2632debe1b1aa04b75dba1048502aa0e06583d1987e5855b59ee05f47f91` |
-| `GLM/eglm_tests.py` | 75,097 | `d63f467ce0f494f03de1587b9fd8003c2ca00af6efe2bf39238e0777e8e0b8bb` |
-| `GLM/glm.py` | 9 | `745dcbec514c9094082e34261eb028daf5cf0b22006ec22a6be0d8b81f6344e6` |
-| `GLM/glm_cleaning_suite.py` | 7,565 | `5d3276b40cf87bbeedb79f753b6989fc4c16e47b0b6bd7a9405eb6d4c6dc0d03` |
-| `GLM/glm_cylindrical_ho_kernel.py` | 9,776 | `fe363bf60b3ef2e840095f96c872d4bc3a288e8f9ff5e3b1efa11f175b9fb742` |
-| `GLM/glm_final_preintegration.py` | 8,212 | `faf342ecbd036b1c3fc1d7f3a5a8d81ebf4f04bb1f964353185cd7cbfb062e3b` |
-| `GeometryAlgebra/ALADIN_G2_kernel_v01.tar` | 655,360 | `3efc528924e646ef70c68e789d0d8b7532e919f9256d747859b9f31237bc58df` |
-| `GeometryAlgebra/ALADIN_G2_v1.0_First_G2-Covariant_MHD_Diagnostic.pdf` | 301,445 | `44b8d672c53b87323516bcd4268c438d0d904a46ce14c96de1f01e562b8eb0c1` |
-| `GeometryAlgebra/g2_confirmation_suite.py` | 6,746 | `0caf4b0216026b924e79b5203450b1d7381f13fbcb24f970922520b940e949b5` |
-| `GeometryAlgebra/g2_karnel.py` | 16,972 | `a81ec9b97dfcb4999ec7ea61788ccce2abf6a7b4f78920df4c4b3e8186abb0b3` |
-| `GeometryAlgebra/run_g2_kernel.py` | 16,972 | `a81ec9b97dfcb4999ec7ea61788ccce2abf6a7b4f78920df4c4b3e8186abb0b3` |
-| `HLLD/ALADIN_hlld_v052.tar` | 3,215,360 | `6af6308eb5081da00ab10ff4245c0232deffa2aa50d67daf82f26b2da702e6de` |
-| `HLLD/ALADIN_hlld_v052_Verification_Report.pdf` | 354,307 | `ff62e9fa85e4fa18eceaffd5345f0f76679916c3ef3eba9588f9cabfccdc4e1b` |
-| `HLLD/HLLD_Zpinch/hlld_x_kernel.py` | 9,447 | `87abfca4aaf72cc833e554e99500bac03d25c6900ac4ffc7c62c44795bcf722e` |
-| `HLLD/HLLD_Zpinch/hlld_y_kernel.py` | 8,731 | `27371dc3c44d8b3dc73929a4760b894df2162773b4e1a111f04de7e82b6c7002` |
-| `HLLD/HLLD_Zpinch/hlld_z_kernel.py` | 8,715 | `492278e68955376481b28f9313f25fd5bef16a17a369c9151d1a6108d64487a9` |
-| `HLLD/HLLD_Zpinch/residual_cylindrical.py` | 3,846 | `bb9e7a5e5a7202de6138705628bf321f75b51b71d9de35d06171c6bdc88294a4` |
-| `HLLD/HLLD_Zpinch/test_conservation.py` | 5,198 | `815feabad4fa1620b0d5bbe311e8674adfb417f88f19fd2ec60e284a6f02a83f` |
-| `HLLD/hlld.py` | 9 | `745dcbec514c9094082e34261eb028daf5cf0b22006ec22a6be0d8b81f6344e6` |
-| `PRIM/ALADIN_prim_v01.tar` | 1,556,480 | `b53a34e30d3f1a72a40748fe7b5104b32f2f533293323a3dd8aa2f1db53ed0f0` |
-| `PRIM/ALADIN_prim_v01_Verification_Report.pdf` | 276,860 | `88fd5576a3a70af9be86bdcd63f4afc90e4488443ce097ae0a832bdb7d118280` |
-| `PRIM/prin.py` | 361 | `7b1219a6c03f6c2c182ac41d2dd748f247a68bcfd01c9a0e21cf1ffe40e10e5e` |
-| `Residual/ALADIN_RESIDUAL_v011_Report.pdf` | 293,689 | `1854c34f9cb9a8e2dbacab870be2fd8cbb94f9bf78f07aec3237012148a80e2a` |
-| `Residual/ALADIN_RESIDUAL_v011_code.tar.gz` | 358,078 | `8c1cab9bee766ff12c19c8fcbd5bf17fc5c1d2500a22519853f2ec1f6fdaf6ba` |
-| `Residual/ALADIN_residual_v01.tar` | 798,720 | `54415e857a99a7f6a37472f62ec7897e9010aa8115efb988c72dfeee7e9e548a` |
-| `Residual/ALADIN_residual_v01_Verification_Report.pdf` | 247,936 | `dac29c8b3d9dbcc62aeb0deba4822b059a8a47f09b1f4f9ee073e7958bf2bcca` |
-| `Residual/residual.py` | 12 | `9eb35ad4fcf028a1f4f4227b6494f872694c8fac2cc0b5430f4042264d79bcd0` |
-| `UCT_Assembly/test_uct_assembly.py` | 13,998 | `6974a2b0df15098df083cf9f225cd29b59ee5f988308b33d4b845879c6b133e9` |
-| `UCT_Assembly/uct_assembly_kernel.py` | 15,127 | `6c81e461c53a5f89994c60d801a255be0c0f745242675be4222744c485401eda` |
+| `Aladin_Limiter/ALADIN-LIM-Classical-08V-OpenScience-Bundle.tar.gz` | 100,933 | `6bef 5d23 e368 0eea 429f cd5d 87e2 25e1 687b 23c6 f301 e05a 44cb a945` |
+| `Aladin_Limiter/ALADIN-LIM-evidence-2026-11-27.tar.gz` | 74,182 | `36a8 cfa1 e969 1a5f 1bb0 4297 824c 7b22 1f5c dacf 9593 afd3 dca8 d7bb` |
+| `Aladin_Limiter/ALADIN-LIM_Volume-II_G24_Technical_Report.pdf` | 113,748 | `70e0 8e63 cc58 ce1c b81e a628 2d80 e90e b27c 8553 58fb 4ec9 5805 77a6` |
+| `Aladin_Limiter/ALADIN-LIM_Volume_III_G59_Technical_Report.pdf` | 446,213 | `bb17 4856 a19a da9f 1a2a ec78 ef39 e9f4 9288 9c55 9805 d8da fe14 c6e2` |
+| `Aladin_Limiter/ALADIN-LIM_v0.3.27_Technical_Report.pdf` | 81,314 | `af0a 364c 2ed4 93e4 c749 2439 d813 3d91 18bd dfae 1651 4513 ae44 6625` |
+| `Aladin_Limiter/VOLUME_III_CLASSICAL_SCALAR_LIMITER_COMPLETE.tar.gz` | 122,137 | `169c f5d8 513e 5e8b 0cb9 fc10 34e5 cbe8 4bc9 6218 1e54 87bc 8445 5bea` |
+| `Aladin_Limiter/cc.py` | 6 | `a45f e488 113e 5b82 4c3f 950f a823 315c 87e8 59db 796d a218 871d afce` |
+| `Curl/ALADIN_UCT_CURL_v1.3.tar` | 5,212,160 | `e229 f24e f9bc 9027 d1dd 6be3 df2c c008 cadd 037c 871f ce3a 726f dae8` |
+| `Curl/ALADIN_UCT_CURL_v1.3_Verification_Report.pdf` | 253,970 | `5523 798b 9aca e259 13f3 e1cf befe bc5d 7f0b 6adc 7325 698f 391f 1739` |
+| `Curl/ALADIN_UCT_CURL_v16_code.tar` | 1,208,320 | `e506 803b 31e6 7606 4a60 eec9 ea1a 1972 0b48 3979 f5f2 3c63 5341 ee50` |
+| `Curl/ALADIN_UCT_CURL_v16_code.tar.gz` | 376,202 | `f598 da09 5308 716c 86e7 a52f 1916 9c83 12a6 dd4c d4ad 3af4 3396 bc83` |
+| `Curl/ALADIN_UCT_CURL_v16_evidence.tar` | 204,800 | `ba80 43e3 db3e b26e fa7e 511a f5bc 6f63 aac3 8567 0dbf a1a3 1067 d78f` |
+| `Curl/ALADIN_UCT_CURL_v16_evidence.tar.gz` | 132,565 | `4ff1 1ce9 8ab8 669b 8274 c200 a770 e575 30a4 b6cd b4d1 933f 201f 301d` |
+| `Curl/ALADIN_uct_curl_v14.tar` | 8,314,880 | `2c5b f99e f84c 223d c856 9518 8ae5 0f07 25e3 8788 4b8e 5953 0812 996c` |
+| `Curl/ALADIN_uct_curl_v14_Verification_Report.pdf` | 248,679 | `e899 0db6 3065 a906 8f04 6f06 4b75 3e22 65a9 07b9 77ba 8314 bce8 d79a` |
+| `Curl/ALADIN_uct_curl_v15_Verification_Report.pdf` | 216,356 | `efca 9756 9945 3b67 f4ff 75c4 c1fe 72bd a04f 8aeb 589e 7c63 3179 4f27` |
+| `Curl/SHA256SUMS.txt` | 379 | `32bf 217b d32d 309f 1dd2 9d02 12d1 d4eb 07fb 43de 8ca2 e29e a009 9351` |
+| `Curl/ZENODO_text-2.txt` | 3,388 | `7dab d783 009e f69f 4307 acc1 c5c5 9216 8c4a 628a 1b54 b5c3 4eb8 e549` |
+| `Curl/test_uct_curl.py` | 21,099 | `fcb6 fe54 45b5 da61 4ac2 a7d1 e433 d31e 7455 c004 1533 3ea0 ee0f 5bb1` |
+| `Curl/uct_curl_karnel.py` | 8,483 | `6418 4ba9 0695 c881 9da2 9a2e 7c74 f49b 662a aef8 1d23 f3bb 9b6c dc33` |
+| `EMF/ALADIN_uct_emf_v02.tar.gz` | 573,382 | `9f97 c025 a31c e2ca dc74 320c ac83 7782 56ff 6e23 8cb0 8024 45e6 10fd` |
+| `EMF/ALADIN_uct_emf_v021.tar` | 1,832,960 | `7889 524d 2031 7fc8 34b2 ae24 b1a2 3859 7f53 2355 a778 9a75 0f7a af1c` |
+| `EMF/ALADIN_uct_emf_v021_Verification_Report.pdf` | 245,640 | `82ad be11 684f 8563 e5ef de0c 8c27 9cb1 3e9d 8d7e 75c9 f1a0 8b52 c146` |
+| `EMF/ALADIN_uct_emf_v02_Verification_Report.pdf` | 312,058 | `28ee cd96 56d9 c96a ba0b 3df0 1d51 763d 4d86 3c5a d01d a21c 9e58 4005` |
+| `EMF/aladin_uct_emf_production.py` | 5,226 | `69d7 072c e19f 4de1 68f8 d347 af63 9842 3071 6d78 1fd1 4adb a6d5 f57c` |
+| `EMF/test_uct_emf.py` | 10,633 | `af8f e024 4890 d3c6 c8c3 a02a 4ef4 364a 9191 fd78 7790 a76a 84d1 8687` |
+| `EMF/uct_emf_karnel.py` | 10,583 | `069f d467 9aa9 25b2 837d 19a6 7090 54d4 3c23 e498 bec9 398d d375 86dd` |
+| `Entropy/Manifold/ALADIN_gyro_v03.tar.gz` | 685,596 | `b755 51b6 139a 5657 2ee8 be7e 3102 6fb1 a2cc 7908 c2f8 e8bb 14d6 8c8d` |
+| `Entropy/Manifold/ALADIN_gyro_v03_Verification_Report.pdf` | 197,899 | `cd0e 49d5 b60f ed0f 733f 141a 4a12 43e7 4692 8cb4 755c d31a a499 993c` |
+| `Entropy/Manifold/Gyrotropic/12moment_gyro.py` | 20,769 | `8465 a1f8 ea51 91c1 cbc1 4497 22fa de43 a515 4820 cf9a 78f0 de50 34a5` |
+| `Entropy/Manifold/Gyrotropic/diag.py` | 882 | `c7d1 ea57 9eb2 6844 42ff 660b cf74 e1a9 f26f c9ec b382 7fbd d102 7408` |
+| `Entropy/Manifold/Gyrotropic/ent_acceptance.py` | 9,871 | `311a 0423 0ca8 ffd7 790a fea3 d6bb f552 72aa 73be 2e2c f413 5965 f80d` |
+| `Entropy/Manifold/Gyrotropic/gyrotropic_cylindrical_kernel.py` | 20,769 | `8465 a1f8 ea51 91c1 cbc1 4497 22fa de43 a515 4820 cf9a 78f0 de50 34a5` |
+| `Entropy/Manifold/Gyrotropic/validate_gyrotropic_v3.py` | 7,524 | `473b 4570 8e5d b892 df35 c261 64c5 0c3b 5348 6d93 aba8 9726 f89a 2ea0` |
+| `Entropy/entropy.py` | 266 | `26de 5f63 bc55 d9a8 e795 9cb7 a861 6020 9e02 9f72 eefc 20b6 53f2 cd08` |
+| `GLM/ALADIN_eglm_v02.tar.gz` | 509,469 | `bc1d 2f60 0da9 e004 ad3c 728b 81c2 c0be 9a70 8782 0af3 1745 5708 5a28` |
+| `GLM/ALADIN_eglm_v02_Verification_Report.pdf` | 260,977 | `b270 1e10 baa0 7b4c 1688 fd02 1a29 91db 7753 8dc1 eccf 0d68 037c e6aa` |
+| `GLM/eglm_production.py` | 9,889 | `0e03 17a5 dae7 5703 9876 00e9 9aa2 f7ab bc07 06be 30d9 4a93 a8ca 47d2` |
+| `GLM/eglm_tests.py` | 75,097 | `783d a5a6 e22e e1de e54c 80f1 6e92 8d95 c066 ec5a c57d 5e4f 3ad8 e0a4` |
+| `GLM/glm.py` | 9 | `88e7 afad ac71 e14b cf14 711f d90f 3f35 1ffd b14b b321 c90a 4dba 6f0d` |
+| `GLM/glm_cleaning_suite.py` | 7,565 | `3c22 c18a cf99 6bcf b3f5 6101 711e 23aa b0d0 98bd dd4d 1c6d 8d78 6da3` |
+| `GLM/glm_cylindrical_ho_kernel.py` | 9,776 | `9f08 8537 2f3b e3ea 9c4a 4940 75f8 4dc6 5299 ea60 8361 13db badc d602` |
+| `GLM/glm_final_preintegration.py` | 8,212 | `7b31 f2aa 485e 4933 7092 3f29 e7fb 6c49 d323 ad52 ee42 0809 db92 5efe` |
+| `GeometryAlgebra/ALADIN_G2_kernel_v01.tar` | 655,360 | `389e 25f6 2e2c 5794 bb89 2b1b ce5b 2ec0 8674 6236 b59d 2f11 d070 8400` |
+| `GeometryAlgebra/ALADIN_G2_v1.0_First_G2-Covariant_MHD_Diagnostic.pdf` | 301,445 | `9cd4 d9a7 d229 2877 e3d1 95d5 299b 5fb6 b4b2 cce0 7bfc 6ec8 7450 829f` |
+| `GeometryAlgebra/g2_confirmation_suite.py` | 6,746 | `a4c0 1712 006f bf99 14ac 2995 3624 086d c2c9 15a2 579d 82b5 403d 0ab2` |
+| `GeometryAlgebra/g2_karnel.py` | 16,972 | `0a13 649f 118e 8e31 7806 deed a45f 5ed9 f35f 1659 fcb9 c479 3c97 5083` |
+| `GeometryAlgebra/run_g2_kernel.py` | 16,972 | `0a13 649f 118e 8e31 7806 deed a45f 5ed9 f35f 1659 fcb9 c479 3c97 5083` |
+| `HLLD/ALADIN_hlld_v052.tar` | 3,215,360 | `7fda 6e52 a14f 95bf 28fb d87a c1f3 5ae2 2b70 ce3b 13e4 e674 c1ae ddb4` |
+| `HLLD/ALADIN_hlld_v052_Verification_Report.pdf` | 354,307 | `d819 2d03 7897 b484 62f1 f9fb 11f0 2b8b 87b0 291b fe73 5581 877e 8a35` |
+| `HLLD/HLLD_Zpinch/hlld_x_kernel.py` | 9,447 | `a734 de71 048f 2084 4680 abf3 3d0d 771e 4677 a1dd 9419 6339 5815 fa21` |
+| `HLLD/HLLD_Zpinch/hlld_y_kernel.py` | 8,731 | `a827 1366 541d fa17 568b e586 3824 81e6 ddac af69 df12 d537 4044 aec8` |
+| `HLLD/HLLD_Zpinch/hlld_z_kernel.py` | 8,715 | `e0d0 5ae4 ea5c ba08 3a5d 97e7 9f8d a133 5265 6ceb e9be 0522 8bf9 5c2c` |
+| `HLLD/HLLD_Zpinch/residual_cylindrical.py` | 3,846 | `1d24 643d 5328 1550 d108 63fb 3fff 82ea 0910 fab6 5caf abc8 3973 ec32` |
+| `HLLD/HLLD_Zpinch/test_conservation.py` | 5,198 | `b870 ad45 2eeb 7df4 a30b e4b9 5ccd 81fc aec5 05ed 8efd ff11 5017 d7f4` |
+| `HLLD/hlld.py` | 9 | `88e7 afad ac71 e14b cf14 711f d90f 3f35 1ffd b14b b321 c90a 4dba 6f0d` |
+| `PRIM/ALADIN_prim_v01.tar` | 1,556,480 | `0c09 242a 767b c404 ed7d 6e5c da32 e9af 3f5e 2e21 b891 7260 47e6 e692` |
+| `PRIM/ALADIN_prim_v01_Verification_Report.pdf` | 276,860 | `5f62 f190 7556 3117 06f6 3238 a83b 1964 fec8 cf1b 512e 7c00 55c9 f5f3` |
+| `PRIM/prin.py` | 361 | `da7b 92a9 ec16 0940 5aef 530d b8ce 1fcd ca72 fd9c 6e98 5fff 8d88 70f4` |
+| `Residual/ALADIN_RESIDUAL_v011_Report.pdf` | 293,689 | `e2bc 8606 a69b abd8 c6fb d716 e4d6 9b78 8f47 3195 d234 e92f b41d c71e` |
+| `Residual/ALADIN_RESIDUAL_v011_code.tar.gz` | 358,078 | `4474 3b4d c6af 3e7e bca4 223d 210e 1ab7 5071 e071 4e50 70e6 8d94 11b7` |
+| `Residual/ALADIN_residual_v01.tar` | 798,720 | `e1ff cbdc 9167 4767 d94e 3fe0 e148 7587 5297 0d13 3a28 70fa 204f cbe4` |
+| `Residual/ALADIN_residual_v01_Verification_Report.pdf` | 247,936 | `d009 3860 43f6 8cd9 a5a3 558f 287f e9a5 3eb1 877a 847c e526 2311 cf1a` |
+| `Residual/residual.py` | 12 | `758f 2498 c0aa 85a1 6d95 9808 417e 4607 dce3 592a 717c 657f 7e38 5960` |
+| `UCT_Assembly/test_uct_assembly.py` | 13,998 | `1911 1e21 5b90 dc34 97ec f22f be7c e6df 595b 5784 f4a7 9ae5 ffed c13a` |
+| `UCT_Assembly/uct_assembly_kernel.py` | 15,127 | `cf2c f58e bd9e 27c9 19d2 c0f9 2367 721b fd2e 18ef ae7c 77cd 10e6 949e` |
 
 ---
 [Back to the main README](../README.md) · [Release Register](../RELEASES.md) · [Reproducing](../REPRODUCING.md)
