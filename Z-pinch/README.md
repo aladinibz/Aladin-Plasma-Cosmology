@@ -5,6 +5,7 @@ The Z-pinch verification series ZP02–ZP15 and ZP60: J × B benchmark, energy, 
 ## Archive and references
 
 - The current Z-pinch benchmark is the [Aladin Z-Pinch Far-Wall Benchmark](../Aladin_Far-Wall_Zpinch_Benchmark/).
+- `zpinch.py` is a placeholder file with no code.
 
 ## Files and fingerprints
 

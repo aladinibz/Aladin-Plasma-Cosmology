@@ -1,10 +1,11 @@
-# Early study: Birkeland
+# Birkeland — planned programme
 
-An early exploratory script on field-aligned (Birkeland) currents, written before the ALADIN Driver and its verified kernels. It is kept for the historical record and is superseded by the Driver; its results are not part of the verified ALADIN results.
+A research programme on field-aligned (Birkeland) currents. **Status: planned.** This folder currently holds only a placeholder file; there is no code and no result here yet.
 
 ## Archive and references
 
 - Current, verified work is in [`AladinDriver/`](../AladinDriver/) and [`Kernels/`](../Kernels/).
+- See [Known limitations](../LIMITATIONS.md) for every placeholder in the repository.
 
 ## Files and fingerprints
 

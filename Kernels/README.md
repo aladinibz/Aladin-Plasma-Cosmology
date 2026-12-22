@@ -19,6 +19,8 @@ The computational kernels of the Driver, each with its code, tests, verification
 
 - Each kernel's Zenodo record is listed in the main [README](../README.md#the-eleven-kernels--purpose-and-archival-references) and in the [Release Register](../RELEASES.md).
 - Some file names keep the historical spelling `karnel`; they are frozen, fingerprinted artefacts and are not renamed.
+- `GLM/glm.py`, `HLLD/hlld.py`, `Residual/residual.py` and `Aladin_Limiter/cc.py` are placeholder files with no code; the kernels themselves are in the archives and production files next to them.
+- `Curl/SHA256SUMS.txt` is kept as published; two files it names are not in this repository (see [Known limitations](../LIMITATIONS.md)).
 
 ## Files and fingerprints
 

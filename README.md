@@ -5,7 +5,6 @@
 **Native cylindrical MHD for Z-pinch and J × B plasma dynamics, from the laboratory to astrophysical scales**
 
 [![DOI: Driver v4.0.2](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24654690-1F5FAD.svg)](https://doi.org/10.5281/zenodo.24654690)
-[![Fingerprints verified](https://github.com/aladinibz/Aladin-Plasma-Cosmology/actions/workflows/verify.yml/badge.svg)](https://github.com/aladinibz/Aladin-Plasma-Cosmology/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![CUDA / CuPy](https://img.shields.io/badge/CUDA-CuPy%20RawKernel-76B900.svg)
@@ -59,6 +58,9 @@ Development results are not release-level claims until they are released.
 | **Current density through the axis** | **84 of 84** decisive headline rows against MPI-AMRVAC; axis-ring current error 1.46e-3 vs 9.18 for $m=2$ at h = 1/128 | CMP-03, [10.5281/zenodo.24906543](https://doi.org/10.5281/zenodo.24906543) |
 | **Kink and sausage growth rates** | More accurate in **all 12** head-to-head rows against MPI-AMRVAC (finest kink +0.115 % vs −1.298 %) | CMP-03, same record |
 | **Bessel J₀ Lundquist field through the axis** | Current order **2.000** (axis 2.00); equilibrium held with GPU = CPU | LUND-01, [10.5281/zenodo.24566722](https://doi.org/10.5281/zenodo.24566722) |
+| **GPU = CPU bit-identical** | Identical bytes on GPU and CPU in all four DRV-05 parts, and for checkpoint recovery (REC-01), start-up (EGLM-02) and evidence modes (OSM-00) in v4.0.2 | The tests named; other tests and hardware state their own scope · [10.5281/zenodo.24654690](https://doi.org/10.5281/zenodo.24654690) |
+| **FAIL kept: stable modes $m=2,3,4$** | Damping ≤ 1.2 % of ω and frequency within 0.22–0.43 %, but **FAIL on convergence order**: a frequency bias of +0.251 % ($m=3$) and +0.282 % ($m=4$), flat under refinement | AXM-01/02, [10.5281/zenodo.24563970](https://doi.org/10.5281/zenodo.24563970); under study in Gen II |
+| **FAIL kept: DRV-05 part A** | Resistive decay D03 and Alfvén wave D06 **FAIL on order** (1.794 and 1.614); D06 diagnosed as time and space errors cancelling under the axis time step, D03 open | DRV-05, see [Quantitative results](#drv-05--the-non-axisymmetric-driver-tests-on-residual-v011-2425-november-2026) |
 | **Where the comparison codes lead** | PLUTO and Athena++ on growth-rate accuracy at coarse grids and on parts of the axis current; MPI-AMRVAC on the Lundquist-field J × B | Stated in each report; the reason Gen II begins with reconstruction |
 
 Results apply to the tested configurations and frozen criteria. Untested regimes are open.
@@ -72,7 +74,10 @@ Results apply to the tested configurations and frozen criteria. Untested regimes
 | Numerical methods and kernel design | [Kernel registry](Kernels/README.md) |
 | Benchmarking against established codes | [Athena++](https://doi.org/10.5281/zenodo.24741238) · [PLUTO](https://doi.org/10.5281/zenodo.24837689) · [MPI-AMRVAC](https://doi.org/10.5281/zenodo.24906543) |
 | Verification methodology and traceability | [ORACLE](https://doi.org/10.5281/zenodo.24978825) · [ProofTrail](https://doi.org/10.5281/zenodo.25293947) |
+| The numerical method (cylindrical finite volumes, UCT, HLLD, the axis) | [Numerical architecture](#numerical-architecture) · [Kernel registry](Kernels/README.md) |
+| What failed, and what is not yet established | [Known limitations](LIMITATIONS.md) |
 | Reproducing a result yourself | [Reproduction guide](REPRODUCING.md) · [Release Register](RELEASES.md) |
+| Citing a version | [Cite](#citation) · [`CITATION.cff`](CITATION.cff) · [Release Register](RELEASES.md) |
 
 *Known failures, limitations and correction histories are part of the scientific record. Astrophysical hypotheses remain hypotheses until tested.*
 
@@ -785,6 +790,7 @@ Aladin-Plasma-Cosmology/
 ├── cmp03/                              # CMP-03: ALADIN vs MPI-AMRVAC v3.2 (final report v1.0.1, results bundles)
 ├── RELEASES.md                         # Release Register: every Zenodo DOI by category
 ├── REPRODUCING.md                      # How to verify and reproduce a result
+├── LIMITATIONS.md                      # Known limitations, kept FAILs and open items
 ├── CITATION.cff
 └── LICENSE
 ```

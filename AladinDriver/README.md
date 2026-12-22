@@ -4,7 +4,7 @@ The ALADIN Native-Cylindrical MHD Driver: its earlier generations (v1.0, v2.5, v
 
 ## Archive and references
 
-- **v4.0.2 (Gen I release):** [10.5281/zenodo.24654690](https://doi.org/10.5281/zenodo.24654690). Verify with `v4.0.2/SHA256SUMS.txt`.
+- **v4.0.2 (Gen I release):** [10.5281/zenodo.24654690](https://doi.org/10.5281/zenodo.24654690). `v4.0.2/SHA256SUMS.txt` is kept as published: two files it names are not in this repository, and `MANIFEST_v4.0.2.sha256` checks the contents of the code archive after unpacking it (see [Known limitations](../LIMITATIONS.md)).
 - The Driver campaigns and their results are summarised in the main [README](../README.md#quantitative-results).
 
 ## Files and fingerprints

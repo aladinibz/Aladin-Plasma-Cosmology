@@ -5,6 +5,7 @@ The second pre-registered comparison, native cylindrical against native cylindri
 ## Archive and references
 
 - Protocol: [10.5281/zenodo.24755474](https://doi.org/10.5281/zenodo.24755474) · Results: [10.5281/zenodo.24837689](https://doi.org/10.5281/zenodo.24837689)
+- This folder holds only a placeholder file, `cac.py`; the complete CMP-02 campaign is in the Zenodo records.
 
 ## Files and fingerprints
 
