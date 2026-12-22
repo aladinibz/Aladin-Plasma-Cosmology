@@ -1,6 +1,6 @@
 # Release Register — ALADIN Plasma Cosmology
 
-Every archival release of the ALADIN Native-Cylindrical MHD Driver, its kernels, benchmarks, comparison campaigns and Open Science methodology, in order of publication. Each record is an independently dated, citable Zenodo deposit (DOI prefix `10.5281/zenodo.`). Records are listed by record number, which follows publication order.
+Every archival release of the ALADIN Native-Cylindrical MHD Driver, its kernels, benchmarks, comparison campaigns and Open Science methodology, organized by research category, chronologically within each category. Each record is an independently dated, citable Zenodo deposit (DOI prefix `10.5281/zenodo.`). Within each category, records are listed by record number, which follows publication order.
 
 An archival DOI establishes a citable research release with its evidence. It does not by itself establish full Driver-integrated qualification; the qualification status of each release is stated in the release itself and in the [README](README.md).
 
@@ -68,4 +68,4 @@ Each protocol was frozen and published before the first scored run of the other 
 
 ## Development history
 
-This repository's commit history begins on 9 November 2026 and is itself a dated record of the work. The complete research archive since 16 November 2026 is fingerprinted in the ALADIN ProofTrail ledger (see the README, *ProofTrail applied to the lab itself*).
+This repository's commit history begins on 9 November 2026 and is itself a dated record of the work. The inventoried research archive since 16 November 2026 is fingerprinted in the ALADIN ProofTrail ledger (see the README, *ProofTrail applied to the lab itself*).

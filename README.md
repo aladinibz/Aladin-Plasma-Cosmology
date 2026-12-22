@@ -640,7 +640,7 @@ Principle: **traceability**. Every conclusion carries a verifiable trail back to
 
 The earlier comparison campaigns (CMP-01…03) ran under the first six pillars; ORACLE and ProofTrail were added after them.
 
-**ProofTrail applied to the lab itself (22 December 2026).** The whole ALADIN research history was put under its own trail: every file from the start of the Open Science workspace (16 November 2026) to Gen II, **79,594 ledger entries**, each with its SHA-256 fingerprint, original date, origin and place in the archive. Every campaign and every fix has its own folder, numbered in the order the work began, with passes and failures kept side by side. The ledger is sealed by a single master fingerprint, and each future version opens with the fingerprint of the one before it. Earlier work is anchored independently by this repository's commit history (from 9 November 2026) and by the Zenodo DOIs. Lab logs and AI review rounds stay private and are not part of the public ledger. The public ledger, campaign register and archive evidence: <!-- FINALIZE AFTER AUDIT: Zenodo DOI + master fingerprint --> *to be published on Zenodo.*
+**ProofTrail applied to the lab itself (22 December 2026).** The inventoried ALADIN research history was put under its own trail: every file from the start of the Open Science workspace (16 November 2026) to Gen II, **79,594 ledger entries**, each with its SHA-256 fingerprint, original date, origin and place in the archive. Every campaign and every fix has its own folder, numbered in the order the work began, with passes and failures kept side by side. The ledger is sealed by a single master fingerprint, and each future version opens with the fingerprint of the one before it. Earlier work is anchored independently by this repository's commit history (from 9 November 2026) and by the Zenodo DOIs. Lab logs and AI review rounds stay private and are not part of the public ledger. The public ledger, campaign register and archive evidence: <!-- FINALIZE AFTER AUDIT: Zenodo DOI + master fingerprint --> *to be published on Zenodo.*
 
 ### Failures stay in the record
 - A FAIL is never deleted, renamed or re-run until it passes. It stays FAIL, with what it measured and why.
@@ -701,6 +701,13 @@ The order of the work; no dates.
 | **Birkeland** | Field-aligned current systems | [`Birkeland/`](Birkeland/) |
 | **Galactic Disk** | Magnetized disks and galactic rotation | [`GalacticDisk/`](GalacticDisk/) |
 | **Gravity** | Gravitational forces compared with electromagnetic ones | [`Gravity/`](Gravity/) |
+| **TRIPLE-J** *(planned)* | Lundquist field: stability, helicity conservation, Taylor relaxation | [`TripleJ_Lundquist/`](TripleJ_Lundquist/) |
+| **Stability law** *(planned)* | Full test of the ALADIN stability law, v0.9 revision | [`StabilityLaw/`](StabilityLaw/) |
+| **SOLAR-01** *(planned)* | Solar-flare spectral investigation | [`SolarFlare_SOLAR-01/`](SolarFlare_SOLAR-01/) |
+| **Solar system** *(planned)* | The second astrophysical programme | [`SolarSystem/`](SolarSystem/) |
+| **Milky Way** *(planned)* | A Milky Way model as a plasma laboratory | [`MilkyWay/`](MilkyWay/) |
+
+Driver generations: [`GenII_Driver_v5.0/`](GenII_Driver_v5.0/) (in development) · [`GenIII_Driver_v6.0/`](GenIII_Driver_v6.0/) (planned).
 
 ---
 
@@ -721,9 +728,15 @@ Aladin-Plasma-Cosmology/
 ├── Kink/  Sausage/                     # Pinch instabilities
 ├── Birkeland/                          # Field-aligned currents
 ├── GalacticDisk/  Gravity/             # Astrophysical applications
+├── GenII_Driver_v5.0/                   # Gen II: v5.0 plan and status (code published at the release)
+├── GenIII_Driver_v6.0/                  # Gen III (planned): plasma–vacuum and relativistic physics
+├── TripleJ_Lundquist/  StabilityLaw/    # Planned experiments
+├── SolarFlare_SOLAR-01/  SolarSystem/  MilkyWay/   # Planned astrophysical programmes
 ├── cmp01/                              # CMP-01: ALADIN vs Athena++ (report, bundle, records)
 ├── cmp02/                              # CMP-02: ALADIN vs PLUTO 4.4
 ├── cmp03/                              # CMP-03: ALADIN vs MPI-AMRVAC v3.2 (final report v1.0.1, results bundles)
+├── RELEASES.md                         # Release Register: every Zenodo DOI by category
+├── REPRODUCING.md                      # How to verify and reproduce a result
 ├── CITATION.cff
 └── LICENSE
 ```

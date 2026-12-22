@@ -9,7 +9,7 @@ The ALADIN Native-Cylindrical MHD Driver: its earlier generations (v1.0, v2.5, v
 
 ## Files and fingerprints
 
-Verify any file with `sha256sum <file>` (Linux) or `shasum -a 256 <file>` (macOS) and compare with the table.
+Verify every file at once from inside this folder with `sha256sum -c FOLDER_SHA256SUMS.txt` (Linux) or `shasum -a 256 -c FOLDER_SHA256SUMS.txt` (macOS); each line must report `OK`. Single files can be compared with the table.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|

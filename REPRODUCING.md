@@ -38,19 +38,19 @@ The [Release Register](RELEASES.md) lists every archived release in publication 
 
 ## 4. Comparison campaigns (CMP-01, CMP-02, CMP-03)
 
-The opponent codes are not redistributed. Each campaign records the exact version of the code it raced against:
+The comparison codes are not redistributed. Each campaign records the exact version of the code it was benchmarked against:
 
-| Campaign | Opponent | Version recorded in the protocol |
+| Campaign | Comparison code | Version recorded in the protocol |
 |---|---|---|
 | CMP-01 | Athena++ | commit `1395e2f543f4368d448cb1a2cf92ba1f910e3416` |
 | CMP-02 | PLUTO | 4.4-patch4 |
 | CMP-03 | MPI-AMRVAC | v3.2, commit `c45d846` |
 
-Obtain the opponent code at that exact version from its official source, then follow the campaign's protocol record on Zenodo.
+Obtain the comparison code at that exact version from its official source, then follow the campaign's protocol record on Zenodo.
 
 ## 5. What a successful reproduction means
 
-- Matching fingerprints prove you ran the same code on the same inputs and obtained the same outputs.
+- Matching fingerprints establish byte identity between the compared artifacts. Independent execution and recorded provenance are additionally required to demonstrate computational reproduction.
 - They do not by themselves prove the physics is right. That rests on the verification against exact solutions, manufactured solutions and independent references described in each campaign.
 - **Failures are part of the record.** If your reproduction disagrees with a published result, that is a finding: please report it, with your environment record, through a GitHub issue or by email (aladinibz@proton.me). It will be published with the work.
 
