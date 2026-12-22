@@ -728,10 +728,10 @@ Aladin-Plasma-Cosmology/
 ├── Kink/  Sausage/                     # Pinch instabilities
 ├── Birkeland/                          # Field-aligned currents
 ├── GalacticDisk/  Gravity/             # Astrophysical applications
-├── GenII_Driver_v5.0/                   # Gen II: v5.0 plan and status (code published at the release)
-├── GenIII_Driver_v6.0/                  # Gen III (planned): plasma–vacuum and relativistic physics
-├── TripleJ_Lundquist/  StabilityLaw/    # Planned experiments
-├── SolarFlare_SOLAR-01/  SolarSystem/  MilkyWay/   # Planned astrophysical programmes
+├── GenII_Driver_v5.0/                  # Gen II: v5.0 plan and status (code published at the release)
+├── GenIII_Driver_v6.0/                 # Gen III (planned): plasma–vacuum and relativistic physics
+├── TripleJ_Lundquist/  StabilityLaw/   # Planned experiments
+├── SolarFlare_SOLAR-01/  SolarSystem/  MilkyWay/  # Planned astrophysical programmes
 ├── cmp01/                              # CMP-01: ALADIN vs Athena++ (report, bundle, records)
 ├── cmp02/                              # CMP-02: ALADIN vs PLUTO 4.4
 ├── cmp03/                              # CMP-03: ALADIN vs MPI-AMRVAC v3.2 (final report v1.0.1, results bundles)
