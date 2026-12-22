@@ -351,7 +351,7 @@ ALADIN leads in equilibrium preservation (**12.6–14.0** and **8.4–11.4 order
 
 | Campaign | What it tests | Result (every FAIL kept) |
 |---|---|---|
-| **SCALAR-01** | The θ-limiter on the cylindrical parabola reconstruction, in time evolution | θ1 variant: **0 theorem violations** over 18 million eligible cells; conservation ≤ 4e-14. **FAIL kept:** the SH variant violates the bound by round-off (≤ 1.7e-18) at the exact CFL ceiling, and the stress injections produced 3 unflagged non-finite outputs per configuration |
+| **SCALAR-01** | The θ-limiter on the cylindrical parabola reconstruction, in time evolution | θ1 variant: **0 theorem violations** over 18 million eligible cells; conservation ≤ 4e-14. **FAIL kept:** the SH variant violates the bound by round-off (≤ 1.7e-18) at the exact CFL ceiling, and the stress inputs produced 3 unflagged non-finite outputs per configuration |
 | **SCALAR-02** | **ACMR-4** (quartic cylindrical moment reconstruction) with **θ1-cert**, an exact-rational certificate oracle | Every certification item **PASS**: 21.6 million cells, 0 theorem-contradicting cells, 14.46 million re-checked independently. **Campaign FAIL** on accuracy gate A1 alone |
 | **SCALAR-03** | **Aladin θ-Pair**: independent left/right face limiting, interior positivity by an exact Bernstein certificate | **22 verdict items PASS**: 20.0 million cells theorem-level, 4.37 million sampled and 220,400 re-checked with 0 failures, orders up to 4.93. **Accuracy against the moment parabola (SCALAR-01):** L1 error **8.95e-8 vs 2.01e-5**, about **225× smaller**, at configuration A′ (sin⁴ advection, N = 512); the same comparison gives about **50×** in A and **32×** in B (a cross-campaign comparison: same test and grid, different campaigns). **FAIL on the accuracy gate G6 in configuration A only**, pre-registered in the frozen design (L1 ratio up to 1.164 against 1.05). Configurations A′ and B pass |
 | **STATIC-01** | Static accuracy of ACMR-4 against high-precision references (80–160 digits, Taylor and Gauss–Legendre oracles) | v1.0 **FAIL** (round-off-sensitive criteria) and v1.1 **FAIL** (a precision leak in the reference code), both kept. **v1.2 PASS 15/15**: worst order **4.96** on the development set and **4.98** on a fresh holdout (design order 5) |
@@ -377,7 +377,7 @@ Alongside the reconstruction work, Gen II rebuilds what surrounds the numerics, 
 **Names.**
 - *Aladin θ-Pair* is an approved working name.
 - *ACMR* (Aladin Cylindrical Moment Reconstruction) and the *Aladin Axis Anchor* are candidate names. Every originality claim waits for the literature check.
-- The admissibility architecture descends from the Founder's ALADIN-LIM Classical 08V limiter ([`Karnels/Aladin_Limiter/`](Karnels/Aladin_Limiter/)).
+- The admissibility architecture descends from the Founder's ALADIN-LIM Classical 08V limiter ([`Kernels/Aladin_Limiter/`](Kernels/Aladin_Limiter/)).
 
 ---
 
@@ -639,6 +639,8 @@ Principle: **traceability**. Every conclusion carries a verifiable trail back to
 
 The earlier comparison campaigns (CMP-01…03) ran under the first six pillars; ORACLE and ProofTrail were added after them.
 
+**ProofTrail applied to the lab itself (22 December 2026).** The whole ALADIN research history was put under its own trail: every file from the start of the Open Science workspace (16 November 2026) to Gen II, **79,594 ledger entries**, each with its SHA-256 fingerprint, original date, origin and place in the archive. Every campaign and every fix has its own folder, numbered in the order the work began, with passes and failures kept side by side. The ledger is sealed by a single master fingerprint, and each future version opens with the fingerprint of the one before it. Earlier work is anchored independently by this repository's commit history (from 9 November 2026) and by the Zenodo DOIs. Lab logs and AI review rounds stay private and are not part of the public ledger. The public ledger, campaign register and archive evidence: <!-- FINALIZE AFTER AUDIT: Zenodo DOI + master fingerprint --> *to be published on Zenodo.*
+
 ### Failures stay in the record
 - A FAIL is never deleted, renamed or re-run until it passes. It stays FAIL, with what it measured and why.
 - Mistakes are published too: a test later found to be ill-posed (DRV-01 D13, Hall heating) keeps its FAIL with the explanation, and kernel defects found by the Driver were fixed in new, separately certified versions: UCT-CURL v1.4 near the axis (→ v1.5) and for odd azimuthal modes (AXJ-01 FAIL kept → v1.6), and RESIDUAL v01, whose axis error was found by manufactured solutions (MMS-01 FAIL kept → v01.1).
@@ -707,10 +709,10 @@ The order of the work; no dates.
 Aladin-Plasma-Cosmology/
 ├── AladinDriver/                       # Driver framework; v4.0.2/ = Gen I release (code, report, CPU/GPU evidence)
 ├── AladinOracle/                       # ORACLE v1.1 and campaign 01 (frozen specification, audits, checksums)
-├── Karnels/                            # The kernels and their test campaigns
+├── Kernels/                            # The kernels and their test campaigns
 │   ├── PRIM/ Entropy/ GeometryAlgebra/ # slots 01-03 (Entropy = GYRO closure)
 │   ├── HLLD/ Residual/ EMF/ Curl/ GLM/ # slots 04-10
-│   ├── UTC_Assambley/                  # slot 11 (certified inside the UCT-EMF release)
+│   ├── UCT_Assembly/                   # slot 11 (certified inside the UCT-EMF release)
 │   └── Aladin_Limiter/                 # ALADIN-LIM admissibility limiter: technical reports (v0.3.27, Volumes II-III, Classical 08V)
 ├── Aladin_Far-Wall_Zpinch_Benchmark/   # the Aladin Z-Pinch Far-Wall Benchmark (paper, references, fit script, mode tables)
 ├── Z-pinch/                            # Z-pinch studies and benchmarks
