@@ -63,7 +63,7 @@ Development results are not release-level claims until they are released.
 | **FAIL kept: DRV-05 part A** | Resistive decay D03 and Alfvén wave D06 **FAIL on order** (1.794 and 1.614); D06 diagnosed as time and space errors cancelling under the axis time step, D03 open | DRV-05, see [Quantitative results](#drv-05--the-non-axisymmetric-driver-tests-on-residual-v011-2425-november-2026) |
 | **Where the comparison codes lead** | PLUTO and Athena++ on growth-rate accuracy at coarse grids and on parts of the axis current; MPI-AMRVAC on the Lundquist-field J × B | Stated in each report; the reason Gen II begins with reconstruction |
 
-Results apply to the tested configurations and frozen criteria. Untested regimes are open.
+Results apply to the tested configurations and frozen criteria. Untested regimes are open. **Every FAIL, limitation and open item is listed in [Known limitations](LIMITATIONS.md).**
 
 ### Research entry points
 

@@ -17,6 +17,8 @@ shasum -a 256 -c SHA256SUMS.txt
 
 Every line must report `OK`. A single mismatch means the file is not the published one: download it again from the Zenodo record.
 
+If a checksum list names a file that is not in this repository, take that file from the Zenodo record of the same release and check it there. Known cases are listed in [LIMITATIONS.md](LIMITATIONS.md).
+
 **macOS note:** Safari unpacks `.gz` files on download by default, which changes their bytes. Before downloading archives, turn off *Safari → Settings → General → Open "safe" files after downloading*.
 
 ## 2. Find the release you need
