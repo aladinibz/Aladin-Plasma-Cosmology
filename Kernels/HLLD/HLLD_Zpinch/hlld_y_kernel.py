@@ -19,8 +19,8 @@ except ImportError:
 hlld_y_kernel = None
 if HAS_CUPY:
     hlld_y_kernel = cp.RawKernel(r"""
-#define GAMMA 1.6666667f
-#define GAMMA_M1 0.6666667f
+#define GAMMA __int_as_float(0x3FD55556)    /* gamma = 5/3, exact float32 bits of the previous literal */
+#define GAMMA_M1 __int_as_float(0x3F2AAAAB) /* gamma - 1 = 2/3, exact float32 bits of the previous literal */
 #define SMALL 1e-12f
 #define SMALL_P 1e-10f
 
