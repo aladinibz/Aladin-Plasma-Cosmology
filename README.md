@@ -5,6 +5,7 @@
 **Native cylindrical MHD for Z-pinch and J × B plasma dynamics, from the laboratory to astrophysical scales**
 
 [![DOI: Driver v4.0.2](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24654690-1F5FAD.svg)](https://doi.org/10.5281/zenodo.24654690)
+[![DOI: ProofTrail v1.0](https://img.shields.io/badge/ProofTrail%20v1.0-10.5281%2Fzenodo.25546120-0A7E8C.svg)](https://doi.org/10.5281/zenodo.25546120)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![CUDA / CuPy](https://img.shields.io/badge/CUDA-CuPy%20RawKernel-76B900.svg)
@@ -21,6 +22,9 @@
 [![REC](https://img.shields.io/badge/REC-deterministic%20recovery-0A7E8C.svg)](#6-rec--protect-the-interrupted-experiment)
 [![ORACLE](https://img.shields.io/badge/ORACLE-verify%20the%20verifiers-0A7E8C.svg)](#7-oracle--verify-the-verifiers)
 [![ProofTrail](https://img.shields.io/badge/ProofTrail-traceability-0A7E8C.svg)](#8-prooftrail--trace-every-conclusion-to-its-evidence)
+
+**433 KB of computational source code, 865 KB including test campaigns, and 76,647 archived research files behind them — every one fingerprinted and verified: the [100 % ProofTrail](https://doi.org/10.5281/zenodo.25546120).**
+Master fingerprint (SHA-256): `d1e1 8e50 3528 15d7 c478 e70d 3a25 5981 0fb4 53ba ee02 79fb ec56 36ac 3ebf e5e2`
 
 **[www.aladinplasmacosmology.com](https://www.aladinplasmacosmology.com)** — the project's home: physics, technology, open science, cosmology, news, the ALADIN Plasma Cosmology Journal and official downloads
 
@@ -693,7 +697,9 @@ Principle: **traceability**. Every conclusion carries a verifiable trail back to
 
 The earlier comparison campaigns (CMP-01…03) ran under the first six pillars; ORACLE and ProofTrail were added after them.
 
-**ProofTrail applied to the lab itself (22 December 2026).** The inventoried ALADIN research history was put under its own trail: every file from the start of the Open Science workspace (16 November 2026) to Gen II, **79,594 ledger entries**, each with its SHA-256 fingerprint, original date, origin and place in the archive. Every campaign and every fix has its own folder, numbered in the order the work began, with passes and failures kept side by side. The ledger is sealed by a single master fingerprint, and each future version opens with the fingerprint of the one before it. Earlier work is anchored independently by this repository's commit history (from 9 November 2026) and by the Zenodo DOIs. Lab logs and AI review rounds stay private and are not part of the public ledger. The public ledger, campaign register and archive evidence: <!-- FINALIZE AFTER AUDIT: Zenodo DOI + master fingerprint --> *to be published on Zenodo.*
+**ProofTrail applied to the lab itself (22 December 2026).** The ALADIN research history was put under its own trail: every file from the start of the Open Science workspace (16 November 2026) to Gen II, each with its SHA-256 fingerprint, original date, origin and place in the archive. Every campaign and every fix has its own folder, numbered in the order the work began, with passes and failures kept side by side. An independent audit re-read every file of the arranged archive and found **all 76,647 ALADIN files byte-identical** to the locked ledger. The ledger is sealed by a single master fingerprint (`d1e18e50352815d7c478e70d3a2559810fb453baee0279fbec5636ac3ebfe5e2`), and each future version opens with the fingerprint of the one before it. Earlier work is anchored independently by this repository's commit history (from 9 November 2026) and by the Zenodo DOIs. Lab logs and AI review rounds stay private and are not part of the public ledger.
+
+**Published: [Aladin ProofTrail v1.0, DOI 10.5281/zenodo.25546120](https://doi.org/10.5281/zenodo.25546120).** The released work (38,853 files, 22.93 GB, 13 archives) is published in full; work still in development (Gen II, accuracy layers) is listed by salted commitment and will be published with Driver v5.0 as version 2.0. The record carries the public ledger (77,463 entries), an independent verifier (`VERIFY_PROOFTRAIL.py`), the verification report and the documented exclusions. The deposit was verified before publication with that same verifier: **38,853 of 38,853 files VERIFIED, verdict PASS.**
 
 ### Failures stay in the record
 - A FAIL is never deleted, renamed or re-run until it passes. It stays FAIL, with what it measured and why.
