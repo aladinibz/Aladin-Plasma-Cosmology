@@ -6,6 +6,7 @@
 
 [![DOI: Driver v4.0.2](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24654690-1F5FAD.svg)](https://doi.org/10.5281/zenodo.24654690)
 [![DOI: ProofTrail v1.0](https://img.shields.io/badge/ProofTrail%20v1.0-10.5281%2Fzenodo.25560350-0A7E8C.svg)](https://doi.org/10.5281/zenodo.25560350)
+[![Ledger: master fingerprint](https://img.shields.io/badge/Ledger-SHA--256%20d1e18e50%E2%80%A6e5e2-C9A227.svg)](https://doi.org/10.5281/zenodo.25560350)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![CUDA / CuPy](https://img.shields.io/badge/CUDA-CuPy%20RawKernel-76B900.svg)
